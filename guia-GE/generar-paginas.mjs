@@ -29,10 +29,27 @@ const { STEPS, CONTENIDO, TITULO_GUIA } = ctx;
 const plantilla = fs.readFileSync(path.join(dir, 'plantilla.html'), 'utf8');
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 
+// Créditos (de proyecto/docs/paso00_presentacion.md, los mismos que el Cuaderno y el PDF)
+function creditosHTML() {
+    const f = path.join(dir, CONTENIDO, 'proyecto/docs/paso00_presentacion.md');
+    if (!fs.existsSync(f)) return '';
+    const md = fs.readFileSync(f, 'utf8').replace(/\r\n/g, '\n').replace(/<!--[\s\S]*?-->/g, '');
+    const cred = (md.split('# Créditos')[1] || '').split('## Agradecimientos');
+    const bloques = cred[0].split(/\n\s*\n/).map(b => b.trim())
+        .map(b => b.match(/^\*\*(.+?)\*\*\n([\s\S]+)$/)).filter(Boolean)
+        .map(m => `<div class="credito"><h3>${esc(m[1])}</h3><ul>${m[2].split('\n').filter(l => l.trim())
+            .map(l => /^https?:\/\//.test(l.trim()) ? `<li><a href="${esc(l.trim())}" target="_blank" rel="noopener">${esc(l.trim().replace(/^https?:\/\//, '').replace(/\/$/, ''))}</a></li>` : `<li>${esc(l.trim())}</li>`).join('')}</ul></div>`);
+    const agr = (cred[1] || '').split('\n').filter(l => /^\s*-\s+/.test(l)).map(l => `<li>${esc(l.replace(/^\s*-\s+/, ''))}</li>`).join('');
+    if (agr) bloques.push(`<div class="credito"><h3>Agradecimientos</h3><ul>${agr}</ul></div>`);
+    return bloques.join('\n');
+}
+const CREDITOS = creditosHTML();
+
 function pagina({ raiz, titulo, descripcion, vista }) {
     return plantilla
         .replace(/{{RAIZ}}/g, raiz)
         .replace(/{{CONT}}/g, raiz + CONTENIDO)
+        .replace('{{CREDITOS}}', CREDITOS)
         .replace(/{{TITULO}}/g, esc(titulo))
         .replace(/{{DESCRIPCION}}/g, esc(descripcion))
         .replace(/{{MODO}}/g, vista === 'guia' ? 'capitulo' : 'contexto');

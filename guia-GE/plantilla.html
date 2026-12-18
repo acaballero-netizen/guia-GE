@@ -9,10 +9,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{{TITULO}}</title>
     <meta name="description" content="{{DESCRIPCION}}">
-    <link rel="stylesheet" href="{{RAIZ}}style.css?v=15">
+    <link rel="stylesheet" href="{{RAIZ}}style.css?v=17">
     <script src="https://cdn.jsdelivr.net/npm/marked@4.3.0/marked.min.js"></script>
-    <script src="{{RAIZ}}documentos.js?v=15" defer></script>
-    <script src="{{RAIZ}}guia.js?v=15" defer></script>
+    <script src="{{RAIZ}}documentos.js?v=17" defer></script>
+    <script src="{{RAIZ}}guia.js?v=17" defer></script>
 </head>
 <body class="pagina-portada" data-modo="{{MODO}}">
 
@@ -77,6 +77,17 @@
             </div>
             <div class="menu-lista" id="menu-lista"></div>
         </nav>
+
+        <!-- Créditos: solo en el modo contexto. Se rellenan desde proyecto/docs/paso00_presentacion.md al generar las páginas -->
+        <section class="creditos-panel" id="creditos">
+            <header class="home-head">
+                <div class="home-eyebrow">Quién ha hecho esta guía</div>
+                <h2 class="home-title">Créditos</h2>
+            </header>
+            <div class="creditos-grid">
+{{CREDITOS}}
+            </div>
+        </section>
 
         <main class="contenido" id="content" role="main">
             <div id="md-render"></div>
