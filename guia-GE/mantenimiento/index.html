@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<!-- Plantilla de TODAS las páginas de la guía (portada y capítulos).
+     NO editar index.html ni las carpetas de capítulo: editar este archivo y ejecutar
+         node generar-paginas.mjs
+     Todas las páginas contienen la web entera; cada una solo cambia el modo con el que arranca. -->
+<html lang="es" data-raiz="../">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mantenimiento · Guía de autoconstrucción Guinea Ecuatorial</title>
+    <meta name="description" content="Mantenimiento: Cuándo revisar, Termitas y reparaciones. Guía de autoconstrucción en Guinea Ecuatorial · Cátedra MADERAMEN.">
+    <link rel="stylesheet" href="../style.css?v=15">
+    <script src="https://cdn.jsdelivr.net/npm/marked@4.3.0/marked.min.js"></script>
+    <script src="../documentos.js?v=15" defer></script>
+    <script src="../guia.js?v=15" defer></script>
+</head>
+<body class="pagina-portada" data-modo="capitulo">
+
+        <!-- ═══ PORTADA ═══ -->
+        <section id="cover">
+            <div class="cover-tag">Proyecto ADSIDEO · UPV / UNGE · Cátedra MADERAMEN</div>
+
+            <h1>Guía de autoconstrucción<br><em>Guinea Ecuatorial</em></h1>
+
+            <p class="cover-subtitle">
+                Un manual práctico, participativo y adaptado al clima tropical. Diseñado junto a comunidades locales en Bata
+                y Malabo para construir viviendas seguras, sostenibles y dignas.
+            </p>
+
+            <!-- Las 3 descargas: se generan desde documentos.js -->
+            <div class="cover-docs" id="cover-docs"></div>
+
+            <div class="cover-bottom">
+                <div class="cover-meta">Diciembre 2026</div>
+                <a href="#guia" class="cover-scroll">
+                    <span>Desliza para leer en línea</span>
+                    <div class="cover-scroll-arrow">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><polyline points="19 12 12 19 5 12"></polyline></svg>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+    <!-- La línea roja separa la portada (siempre arriba) de la guía -->
+    <div class="linea-roja" id="guia"></div>
+
+    <!-- ═══ ZONA DE LA GUÍA ═══
+         Dos modos (body[data-modo]):
+           contexto → «Contexto y motivación» y debajo el índice de capítulos, centrado
+           capitulo → el mismo índice pasa a la izquierda como menú y a la derecha va el texto -->
+    <div class="zona" id="zona">
+
+        <section class="contexto-panel" id="contexto">
+            <header class="home-head">
+                <div class="home-eyebrow">Proyecto ADSIDEO Cooperación 2024</div>
+                <h2 class="home-title">Contexto y motivación</h2>
+            </header>
+                <div class="md-body home-text">
+                    <p>El 7 de marzo de 2021, la explosión del arsenal militar de Bata destruyó más de 700 viviendas y dejó miles de personas sin hogar. Desde entonces, la Cátedra MADERAMEN de la UPV trabaja en colaboración con comunidades locales y actores en Guinea Ecuatorial para responder a esta emergencia habitacional.</p>
+
+                    <p>El proyecto ADSIDEO "Autoconstrucción sostenible y participativa de viviendas en Guinea Ecuatorial" es una iniciativa desarrollada en colaboración con instituciones locales: la Universidad Nacional de Guinea Ecuatorial (UNGE) y la ONG REMAR. La metodología combina investigación académica rigurosa con trabajo comunitario participativo basado en Desarrollo Comunitario Basado en Activos (ABCD).</p>
+
+                    <p>Esta guía es el resultado de un proceso participativo de cuatro años desarrollado en colaboración directa con comunidades de la etnia fang para garantizar que fuera culturalmente pertinente, técnicamente segura y realmente replicable. No es un manual teórico, sino una herramienta práctica basada en experiencia real de construcción y en las necesidades específicas del contexto local.</p>
+
+                    <blockquote><p>⚠️ <strong>Importante:</strong> Todas las recomendaciones estructurales o de seguridad incluidas en esta guía deben ser validadas por profesionales técnicos cualificados antes de su aplicación en proyectos reales. Esta guía proporciona orientaciones de buenas prácticas, pero no sustituye la consulta con arquitectos o ingenieros locales.</p></blockquote>
+                </div>
+        </section>
+
+        <nav class="menu" id="menu" aria-label="Capítulos de la guía">
+            <div class="menu-head">
+                <div class="home-eyebrow">Guía en línea</div>
+                <h2 class="home-title menu-title">Capítulos</h2>
+                <p class="home-lead menu-lead">La guía en línea, organizada por pasos constructivos: desde la preparación del terreno hasta el mantenimiento.</p>
+                <button class="menu-movil" type="button" onclick="toggleMenuMovil()" aria-expanded="false">Índice
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                </button>
+            </div>
+            <div class="menu-lista" id="menu-lista"></div>
+        </nav>
+
+        <main class="contenido" id="content" role="main">
+            <div id="md-render"></div>
+        </main>
+    </div>
+
+    <!-- ═══ COLABORADORES ═══ -->
+    <section class="home-section logos-section">
+                <div class="intro-partners">
+                    <p class="intro-partners-label">En colaboración con</p>
+                    <div class="intro-logos">
+                        <a href="https://www.upv.es/entidades/ccd/" target="_blank" rel="noreferrer noopener" title="UPV + CCD"><img src="../Imagenes/LOGO_UPV+CCD.jpg" alt="UPV + CCD" loading="lazy"></a>
+                        <a href="https://calab.es/catedra-maderamen/" target="_blank" rel="noreferrer noopener" title="Cátedra MADERAMEN"><img src="../Imagenes/LOGO_MADERAMEN.png" alt="MADERAMEN" loading="lazy"></a>
+                        <a href="https://ungecampus.com/" target="_blank" rel="noreferrer noopener" title="Universidad Nacional de Guinea Ecuatorial"><img src="../Imagenes/LOGO_Universidad%20Nacional%20de%20Guinea%20Ecuatorial.png" alt="UNGE" loading="lazy"></a>
+                        <a href="https://remar.org/guinea-ecuatorial/" target="_blank" rel="noreferrer noopener" title="REMAR Guinea Ecuatorial"><img src="../Imagenes/LOGO_Remar.png" alt="REMAR" loading="lazy"></a>
+                    </div>
+                </div>
+    </section>
+
+        <footer id="site-footer">
+            <div class="footer-inner">
+                <div class="footer-copy">
+                    <p>Guía para el proyecto ADSIDEO Cooperación 2024 — "Autoconstrucción sostenible y participativa de viviendas en Guinea Ecuatorial"</p>
+                </div>
+            </div>
+        </footer>
+
+    <!-- Panel lateral de fotografías de referencia -->
+    <aside id="images-panel">
+        <div class="images-panel-header">
+            <h3>Fotografías de referencia</h3>
+            <button onclick="toggleImagesPanel()" class="close-images-btn" aria-label="Cerrar panel de imágenes">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+            </button>
+        </div>
+        <div id="images-container" class="images-panel-content"></div>
+    </aside>
+    <button id="images-toggle-btn" onclick="toggleImagesPanel()" style="display: none;" aria-label="Abrir panel de imágenes">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+        <span id="images-count">0</span>
+    </button>
+</body>
+</html>
