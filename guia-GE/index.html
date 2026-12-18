@@ -1,895 +1,122 @@
 <!DOCTYPE html>
-<html lang="es">
-
+<!-- Plantilla de TODAS las páginas de la guía (portada y capítulos).
+     NO editar index.html ni las carpetas de capítulo: editar este archivo y ejecutar
+         node generar-paginas.mjs
+     Todas las páginas contienen la web entera; cada una solo cambia el modo con el que arranca. -->
+<html lang="es" data-raiz="">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Guía de Autoconstrucción · MADERAMEN</title>
+    <title>Guía de autoconstrucción Guinea Ecuatorial · MADERAMEN</title>
+    <meta name="description" content="Guía práctica y participativa de autoconstrucción de viviendas en madera en Guinea Ecuatorial. Documentos para descargar y guía en línea por capítulos.">
+    <link rel="stylesheet" href="style.css?v=15">
     <script src="https://cdn.jsdelivr.net/npm/marked@4.3.0/marked.min.js"></script>
-    <link rel="stylesheet" href="style.css?v=2">
-
-
+    <script src="documentos.js?v=15" defer></script>
+    <script src="guia.js?v=15" defer></script>
 </head>
+<body class="pagina-portada" data-modo="contexto">
 
-<body>
+        <!-- ═══ PORTADA ═══ -->
+        <section id="cover">
+            <div class="cover-tag">Proyecto ADSIDEO · UPV / UNGE · Cátedra MADERAMEN</div>
 
-    <!-- ═══ PORTADA ═══════════════════════════════════════════════ -->
-    <section id="cover">
+            <h1>Guía de autoconstrucción<br><em>Guinea Ecuatorial</em></h1>
 
-        <div class="cover-tag">Proyecto ADSIDEO · UPV / UNGE · Cátedra MADERAMEN</div>
+            <p class="cover-subtitle">
+                Un manual práctico, participativo y adaptado al clima tropical. Diseñado junto a comunidades locales en Bata
+                y Malabo para construir viviendas seguras, sostenibles y dignas.
+            </p>
 
-        <h1>Guía de autoconstrucción<br><em>Guinea Ecuatorial</em></h1>
+            <!-- Las 3 descargas: se generan desde documentos.js -->
+            <div class="cover-docs" id="cover-docs"></div>
 
-        <p class="cover-subtitle">
-            Un manual práctico, participativo y adaptado al clima tropical. Diseñado junto a comunidades locales en Bata
-            y Malabo para construir viviendas seguras, sostenibles y dignas.
-        </p>
-
-        <div class="cover-actions">
-            <a href="https://drive.google.com/uc?export=download&id=1Jtl8DafRwY5Y01rYE3oOEJmzPOrPdhlp"
-                class="btn cover-btn-pdf" target="_blank" rel="noreferrer noopener">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
-                    stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-                    <polyline points="7 10 12 15 17 10" />
-                    <line x1="12" y1="15" x2="12" y2="3" />
-                </svg>
-                Descargar guía en PDF
-            </a>
-        </div>
-
-        <div class="cover-bottom">
-            <div class="cover-meta">
-                Versión de trabajo · Mayo 2026
+            <div class="cover-bottom">
+                <div class="cover-meta">Diciembre 2026</div>
+                <a href="#guia" class="cover-scroll">
+                    <span>Desliza para leer en línea</span>
+                    <div class="cover-scroll-arrow">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><polyline points="19 12 12 19 5 12"></polyline></svg>
+                    </div>
+                </a>
             </div>
-            <a href="#wiki" class="cover-scroll">
-                <span>Desliza para leer en línea</span>
-                <div class="cover-scroll-arrow">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
-                        stroke-linecap="round" stroke-linejoin="round">
-                        <line x1="12" y1="5" x2="12" y2="19"></line>
-                        <polyline points="19 12 12 19 5 12"></polyline>
-                    </svg>
+        </section>
+
+    <!-- La línea roja separa la portada (siempre arriba) de la guía -->
+    <div class="linea-roja" id="guia"></div>
+
+    <!-- ═══ ZONA DE LA GUÍA ═══
+         Dos modos (body[data-modo]):
+           contexto → «Contexto y motivación» y debajo el índice de capítulos, centrado
+           capitulo → el mismo índice pasa a la izquierda como menú y a la derecha va el texto -->
+    <div class="zona" id="zona">
+
+        <section class="contexto-panel" id="contexto">
+            <header class="home-head">
+                <div class="home-eyebrow">Proyecto ADSIDEO Cooperación 2024</div>
+                <h2 class="home-title">Contexto y motivación</h2>
+            </header>
+                <div class="md-body home-text">
+                    <p>El 7 de marzo de 2021, la explosión del arsenal militar de Bata destruyó más de 700 viviendas y dejó miles de personas sin hogar. Desde entonces, la Cátedra MADERAMEN de la UPV trabaja en colaboración con comunidades locales y actores en Guinea Ecuatorial para responder a esta emergencia habitacional.</p>
+
+                    <p>El proyecto ADSIDEO "Autoconstrucción sostenible y participativa de viviendas en Guinea Ecuatorial" es una iniciativa desarrollada en colaboración con instituciones locales: la Universidad Nacional de Guinea Ecuatorial (UNGE) y la ONG REMAR. La metodología combina investigación académica rigurosa con trabajo comunitario participativo basado en Desarrollo Comunitario Basado en Activos (ABCD).</p>
+
+                    <p>Esta guía es el resultado de un proceso participativo de cuatro años desarrollado en colaboración directa con comunidades de la etnia fang para garantizar que fuera culturalmente pertinente, técnicamente segura y realmente replicable. No es un manual teórico, sino una herramienta práctica basada en experiencia real de construcción y en las necesidades específicas del contexto local.</p>
+
+                    <blockquote><p>⚠️ <strong>Importante:</strong> Todas las recomendaciones estructurales o de seguridad incluidas en esta guía deben ser validadas por profesionales técnicos cualificados antes de su aplicación en proyectos reales. Esta guía proporciona orientaciones de buenas prácticas, pero no sustituye la consulta con arquitectos o ingenieros locales.</p></blockquote>
                 </div>
-            </a>
-        </div>
-    </section>
+        </section>
 
-    <!-- ═══ WIKI ═══════════════════════════════════════════════════ -->
-
-    <!-- Topbar móvil -->
-    <div id="topbar">
-        <button id="menu-toggle" onclick="toggleMenu()" aria-label="Abrir menú">
-            <span></span><span></span><span></span>
-        </button>
-        <div id="topbar-title">Guía MADERAMEN</div>
-    </div>
-
-    <div id="overlay" onclick="closeMenu()"></div>
-
-    <div id="wiki">
-
-        <!-- SIDEBAR -->
-        <nav id="sidebar" aria-label="Índice de la guía">
-            <div class="sidebar-header">
-                <div class="sidebar-logo">Cátedra MADERAMEN</div>
-                <div class="sidebar-title">Guía de autoconstrucción<br>Guinea Ecuatorial</div>
-            </div>
-
-            <div class="sidebar-nav" id="sidebar-nav">
-                <!-- Generado por JS -->
-            </div>
-        </nav>
-
-        <!-- CONTENIDO -->
-        <main id="content" role="main">
-            <div id="md-render">
-                <div class="loading">
-                    <div class="loading-dot"></div>
-                    Cargando...
-                </div>
-            </div>
-        </main>
-
-        <!-- PANEL LATERAL DERECHO DE IMÁGENES -->
-        <aside id="images-panel">
-            <div class="images-panel-header">
-                <h3>Fotografías de referencia</h3>
-                <button onclick="toggleImagesPanel()" class="close-images-btn" aria-label="Cerrar panel de imágenes">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                        stroke-linecap="round" stroke-linejoin="round">
-                        <line x1="18" y1="6" x2="6" y2="18"></line>
-                        <line x1="6" y1="6" x2="18" y2="18"></line>
-                    </svg>
+        <nav class="menu" id="menu" aria-label="Capítulos de la guía">
+            <div class="menu-head">
+                <div class="home-eyebrow">Guía en línea</div>
+                <h2 class="home-title menu-title">Capítulos</h2>
+                <p class="home-lead menu-lead">La guía en línea, organizada por pasos constructivos: desde la preparación del terreno hasta el mantenimiento.</p>
+                <button class="menu-movil" type="button" onclick="toggleMenuMovil()" aria-expanded="false">Índice
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
                 </button>
             </div>
-            <div id="images-container" class="images-panel-content">
-                <!-- Generado por JS -->
-            </div>
-        </aside>
+            <div class="menu-lista" id="menu-lista"></div>
+        </nav>
 
-        <!-- BOTÓN FLOTANTE PARA ABRIR PANEL -->
-        <button id="images-toggle-btn" onclick="toggleImagesPanel()" style="display: none;"
-            aria-label="Abrir panel de imágenes">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                stroke-linecap="round" stroke-linejoin="round">
-                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
-                <circle cx="8.5" cy="8.5" r="1.5"></circle>
-                <polyline points="21 15 16 10 5 21"></polyline>
-            </svg>
-            <span id="images-count">0</span>
-        </button>
-
+        <main class="contenido" id="content" role="main">
+            <div id="md-render"></div>
+        </main>
     </div>
 
-    <footer id="site-footer">
-        <div class="footer-inner">
-            <div class="footer-copy">
-                <p>Guía para el proyecto ADSIDEO Cooperación 2024 — "Autoconstrucción sostenible y participativa de
-                    viviendas en Guinea Ecuatorial"</p>
+    <!-- ═══ COLABORADORES ═══ -->
+    <section class="home-section logos-section">
+                <div class="intro-partners">
+                    <p class="intro-partners-label">En colaboración con</p>
+                    <div class="intro-logos">
+                        <a href="https://www.upv.es/entidades/ccd/" target="_blank" rel="noreferrer noopener" title="UPV + CCD"><img src="Imagenes/LOGO_UPV+CCD.jpg" alt="UPV + CCD" loading="lazy"></a>
+                        <a href="https://calab.es/catedra-maderamen/" target="_blank" rel="noreferrer noopener" title="Cátedra MADERAMEN"><img src="Imagenes/LOGO_MADERAMEN.png" alt="MADERAMEN" loading="lazy"></a>
+                        <a href="https://ungecampus.com/" target="_blank" rel="noreferrer noopener" title="Universidad Nacional de Guinea Ecuatorial"><img src="Imagenes/LOGO_Universidad%20Nacional%20de%20Guinea%20Ecuatorial.png" alt="UNGE" loading="lazy"></a>
+                        <a href="https://remar.org/guinea-ecuatorial/" target="_blank" rel="noreferrer noopener" title="REMAR Guinea Ecuatorial"><img src="Imagenes/LOGO_Remar.png" alt="REMAR" loading="lazy"></a>
+                    </div>
+                </div>
+    </section>
+
+        <footer id="site-footer">
+            <div class="footer-inner">
+                <div class="footer-copy">
+                    <p>Guía para el proyecto ADSIDEO Cooperación 2024 — "Autoconstrucción sostenible y participativa de viviendas en Guinea Ecuatorial"</p>
+                </div>
             </div>
-            <div class="footer-logos">
-                <a href="https://www.upv.es/entidades/ccd/" target="_blank" rel="noreferrer noopener">
-                    <img src="Imagenes/LOGO_UPV+CCD.jpg" alt="UPV + CCD" loading="lazy">
-                </a>
-                <a href="https://calab.es/catedra-maderamen/" target="_blank" rel="noreferrer noopener">
-                    <img src="Imagenes/LOGO_MADERAMEN.png" alt="MADERAMEN" loading="lazy">
-                </a>
-                <a href="https://ungecampus.com/" target="_blank" rel="noreferrer noopener">
-                    <img src="Imagenes/LOGO_Universidad%20Nacional%20de%20Guinea%20Ecuatorial.png"
-                        alt="Universidad Nacional de Guinea Ecuatorial" loading="lazy">
-                </a>
-            </div>
+        </footer>
+
+    <!-- Panel lateral de fotografías de referencia -->
+    <aside id="images-panel">
+        <div class="images-panel-header">
+            <h3>Fotografías de referencia</h3>
+            <button onclick="toggleImagesPanel()" class="close-images-btn" aria-label="Cerrar panel de imágenes">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+            </button>
         </div>
-    </footer>
-
-    <script>
-        // ─────────────────────────────────────────────
-        // ESTRUCTURA DE LA GUÍA
-        // Ajustar las rutas a la estructura real del repo
-        // ─────────────────────────────────────────────
-
-        const STEPS = [
-            {
-                id: 'intro',
-                num: '',
-                label: 'Presentación',
-                file: null,
-                intro: true
-            },
-            {
-                id: 'criterios',
-                num: '00',
-                label: 'Criterios de diseño',
-                file: 'proyecto/docs/paso00_criterios_de_diseño.md',
-                hidden: true
-            },
-            {
-                id: 'paso0',
-                num: '01',
-                label: 'Pasos previos',
-                file: 'proyecto/docs/paso01_pasos_previos.md',
-                subsections: [
-                    'Análisis del terreno',
-                    'Limpieza del terreno',
-                    'Nivelación',
-                    'Replanteo'
-                ]
-            },
-            {
-                id: 'paso1',
-                num: '02',
-                label: 'Fundamentos',
-                file: 'proyecto/docs/paso02_cimentacion.md',
-                subsections: [
-                    'Zapata corrida',
-                    'Zócalo'
-                ]
-            },
-            {
-                id: 'paso2',
-                num: '03',
-                label: 'Cerramiento',
-                file: 'proyecto/docs/paso03_cerramiento.md',
-                subsections: [
-                    'Durmiente',
-                    'Montantes',
-                    'Tablas de cerramiento'
-                ]
-            },
-            {
-                id: 'paso3',
-                num: '04',
-                label: 'Cubierta',
-                file: 'proyecto/docs/paso04_cubierta.md',
-                subsections: [
-                    'Cercha',
-                    'Chapa de zinc y rastreles',
-                    'Falso techo'
-                ]
-            },
-            {
-                id: 'paso4',
-                num: '05',
-                label: 'Carpintería',
-                file: 'proyecto/docs/paso05_carpinterias.md',
-                subsections: [
-                    'Particiones interiores',
-                    'Carpintería'
-                ]
-            },
-            {
-                id: 'paso5',
-                num: '06',
-                label: 'Instalaciones',
-                file: 'proyecto/docs/paso06_instalaciones.md',
-                hidden: true
-            },
-            {
-                id: 'paso6',
-                num: '',
-                label: 'Mantenimiento',
-                file: 'proyecto/docs/paso99_mantenimiento.md'
-            },
-            {
-                id: 'bibliografia',
-                num: '📚',
-                label: 'Bibliografía y referencias',
-                file: 'bibliografia.md',
-                hidden: true
-            }
-        ];
-
-        // ─────────────────────────────────────────────
-        // ESTADO
-        // ─────────────────────────────────────────────
-
-        let currentStep = null;
-        let sidebarImagesData = [];
-
-        // ─────────────────────────────────────────────
-        // RENDERIZAR NAV LATERAL
-        // ─────────────────────────────────────────────
-
-        function buildNav() {
-            const nav = document.getElementById('sidebar-nav');
-            let html = '';
-
-            html += '<div class="nav-section-label">Índice</div>';
-
-            STEPS.filter(s => !s.hidden).forEach(step => {
-                const isAvail = step.file || step.intro;
-                const dimStyle = !isAvail ? 'opacity:0.4;pointer-events:none;' : '';
-
-                html += `
-      <button class="nav-item ${step.intro ? 'active' : ''}"
-              id="nav-${step.id}"
-              onclick="loadStep('${step.id}')"
-              style="${dimStyle}">
-        <span class="nav-num">${step.num}</span>
-        <span>${step.label}${step.upcoming ? ' <small style="font-family:var(--mono);font-size:10px;color:var(--ink-light)">(próx.)</small>' : ''}</span>
-      </button>
-      <div class="nav-sub" id="sub-${step.id}" style="display:none"></div>`;
-            });
-
-            nav.innerHTML = html;
-        }
-
-        function updateSubsections(stepId) {
-            // Ocultar todos los submenús primero
-            document.querySelectorAll('.nav-sub').forEach(el => {
-                el.style.display = 'none';
-                el.innerHTML = '';
-            });
-
-            const subContainer = document.getElementById('sub-' + stepId);
-            if (!subContainer) return;
-
-            // Obtener todos los encabezados H2 del contenido actual
-            const h2s = document.querySelectorAll('#md-render h2');
-            if (h2s.length === 0) {
-                subContainer.style.display = 'none';
-                return;
-            }
-
-            let html = '';
-            h2s.forEach(h2 => {
-                const label = h2.textContent.trim();
-
-                // Asegurarse de que el elemento tiene ID
-                if (!h2.id) {
-                    h2.id = slugify(label);
-                }
-                const id = h2.id;
-
-                html += `
-        <button class="nav-item sub-nav-item" data-anchor="${id}" onclick="scrollToAnchor('${id}')" style="padding-left:0">
-          <span style="width:8px;height:1px;background:var(--ink-faint);display:inline-block;margin-top:10px;flex-shrink:0"></span>
-          <span style="font-size:12.5px;color:var(--ink-mid)">${label}</span>
-        </button>`;
-            });
-
-            subContainer.innerHTML = html;
-            subContainer.style.display = 'block';
-        }
-
-        function slugify(text) {
-            return text.toLowerCase()
-                .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
-                .replace(/[^a-z0-9\s-]/g, '')
-                .trim()
-                .replace(/\s+/g, '-');
-        }
-
-        let isScrollingToAnchor = false;
-
-        function scrollToAnchor(id) {
-            const el = document.getElementById(id);
-            if (el) {
-                isScrollingToAnchor = true;
-
-                // Resaltar botón de inmediato
-                document.querySelectorAll('.sub-nav-item').forEach(btn => {
-                    if (btn.getAttribute('data-anchor') === id) {
-                        btn.classList.add('active');
-                    } else {
-                        btn.classList.remove('active');
-                    }
-                });
-
-                el.scrollIntoView({ behavior: 'smooth', block: 'start' });
-
-                // Habilitar Scroll Spy después de terminar el scroll suave
-                setTimeout(() => {
-                    isScrollingToAnchor = false;
-                }, 800);
-
-                closeMenu();
-            }
-        }
-
-        function initScrollSpy() {
-            window.addEventListener('scroll', () => {
-                if (isScrollingToAnchor) return;
-
-                const h2s = document.querySelectorAll('#md-render h2');
-                if (h2s.length === 0) return;
-
-                let activeId = null;
-                const scrollPosition = window.scrollY + 100; // Margen superior por cabeceras
-
-                h2s.forEach(h2 => {
-                    const top = h2.offsetTop;
-                    if (scrollPosition >= top) {
-                        activeId = h2.id;
-                    }
-                });
-
-                // Por defecto el primero si no hay ninguno activo pero estamos en la página
-                if (!activeId && h2s.length > 0) {
-                    activeId = h2s[0].id;
-                }
-
-                // Resaltar en la barra lateral
-                document.querySelectorAll('.sub-nav-item').forEach(btn => {
-                    if (btn.getAttribute('data-anchor') === activeId) {
-                        btn.classList.add('active');
-                    } else {
-                        btn.classList.remove('active');
-                    }
-                });
-            });
-        }
-
-        // ─────────────────────────────────────────────
-        // CARGAR UN PASO
-        // ─────────────────────────────────────────────
-
-        async function loadStep(stepId) {
-            const step = STEPS.find(s => s.id === stepId);
-            if (!step) return;
-
-            // Update nav active state
-            document.querySelectorAll('.nav-item').forEach(el => el.classList.remove('active'));
-            const navBtn = document.getElementById('nav-' + stepId);
-            if (navBtn) navBtn.classList.add('active');
-
-            // Hide all submenus
-            document.querySelectorAll('.nav-sub').forEach(el => el.style.display = 'none');
-
-            // Update mobile topbar title
-            document.getElementById('topbar-title').textContent = step.label || 'Guía MADERAMEN';
-
-            closeMenu();
-
-            const render = document.getElementById('md-render');
-
-            // Intro page
-            if (step.intro) {
-                render.innerHTML = buildIntroHTML();
-                updateSubsections(stepId);
-                return;
-            }
-
-            // Upcoming
-            if (!step.file) {
-                render.innerHTML = `
-      <div style="padding:3rem 0;color:var(--ink-light)">
-        <div style="font-family:var(--mono);font-size:11px;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:1rem;color:var(--red)">En preparación</div>
-        <p style="font-family:var(--serif);font-size:1.4rem;font-weight:400">La sección <em>${step.label}</em> está en desarrollo.</p>
-        <p style="font-size:14px;margin-top:1rem;color:var(--ink-mid)">Este contenido se incorporará a la guía tras la próxima misión de campo y la validación técnica del equipo.</p>
-      </div>`;
-                updateSubsections(stepId);
-                return;
-            }
-
-            // Loading
-            render.innerHTML = `<div class="loading"><div class="loading-dot"></div>Cargando ${step.label}...</div>`;
-
-            try {
-                const resp = await fetch(step.file);
-                if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
-                const raw = await resp.text();
-                renderMarkdown(raw, step);
-
-                // Generar subsecciones dinámicas
-                updateSubsections(stepId);
-
-                window.scrollTo({ top: document.getElementById('wiki').offsetTop, behavior: 'smooth' });
-            } catch (err) {
-                render.innerHTML = `
-      <div class="error-block">
-        <strong>No se pudo cargar el archivo</strong><br><br>
-        Ruta: <code>${step.file}</code><br><br>
-        ${err.message}<br><br>
-        <span style="opacity:0.7">Asegúrate de estar sirviendo la web desde un servidor local (p. ej.: <code>python -m http.server</code>) y de que los archivos .md están en la ruta correcta.</span>
-      </div>`;
-            }
-        }
-
-        // ─────────────────────────────────────────────
-        // RENDERIZAR MARKDOWN
-        // ─────────────────────────────────────────────
-
-        function renderMarkdown(raw, step) {
-            // Reiniciar estado de imágenes del sidebar
-            sidebarImagesData = [];
-            const imagesToggleBtn = document.getElementById('images-toggle-btn');
-            const imagesContainer = document.getElementById('images-container');
-
-            // Cerrar panel por defecto al cambiar de paso
-            document.getElementById('images-panel').classList.remove('open');
-            imagesContainer.innerHTML = '';
-
-            // Eliminar comentarios HTML (<!-- PROMPT: --> y <!-- TODO: -->)
-            let cleaned = raw
-                .replace(/<!--[\s\S]*?-->/g, '')
-                // Eliminar líneas de navegación estilo [← paso] | [paso →]
-                .replace(/\[←[^\]]*\]\([^)]*\)\s*\|\s*\[[^\]]*→\]\([^)]*\)/g, '')
-                .replace(/\[← [^\]]*\]\([^)]*\)/g, '')
-                .replace(/\[[^\]]*→\]\([^)]*\)/g, '')
-                .trim();
-
-            // Detectar y reemplazar el link de la calculadora con un contenedor id
-            let hasCalculator = false;
-            if (cleaned.includes('calculadora_345.html')) {
-                cleaned = cleaned.replace(/\[[^\]]*\]\(calculadora_345\.html\)/g, '<div id="calculator-345-container"></div>');
-                hasCalculator = true;
-            }
-
-            // Corregir rutas de imágenes en etiquetas HTML <img> (ej. src="imagenes/...")
-            cleaned = cleaned.replace(/src=["']imagenes\//g, 'src="proyecto/docs/imagenes/');
-
-            // Renderer personalizado — API marked v4
-            const renderer = new marked.Renderer();
-
-            // Headings con ID para anclas de navegación
-            renderer.heading = function (text, level) {
-                const plainText = String(text).replace(/<[^>]+>/g, '');
-                const id = slugify(plainText);
-                return `<h${level} id="${id}">${text}</h${level}>\n`;
-            };
-
-            // Imágenes: corregir rutas relativas y gestionar las del sidebar
-            renderer.image = function (href, title, text) {
-                let src = href;
-                if (src && !src.startsWith('http') && !src.startsWith('/') && !src.startsWith('data:')) {
-                    src = 'proyecto/docs/' + src;
-                }
-
-                // Si el título es "sidebar", interceptar la imagen
-                if (title && title.trim().toLowerCase() === 'sidebar') {
-                    const imgId = 'sidebar-img-' + sidebarImagesData.length;
-                    sidebarImagesData.push({ id: imgId, src, text: text || 'Imagen de referencia' });
-
-                    // Devolver un botón inline en el texto
-                    return `<button class="inline-img-btn" onclick="openAndScrollToImage('${imgId}')" aria-label="Ver imagen: ${text}">
-                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                                    <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
-                                    <circle cx="8.5" cy="8.5" r="1.5"></circle>
-                                    <polyline points="21 15 16 10 5 21"></polyline>
-                                </svg>
-                                <span>Ver foto ${text ? ': ' + text : ''}</span>
-                            </button>`;
-                }
-
-                // Imagen normal (en el texto)
-                return `<img src="${src}" alt="${text || ''}" title="${title || ''}" onerror="this.style.display='none'" loading="lazy">`;
-            };
-
-            // Configurar marked v4
-            marked.setOptions({
-                renderer,
-                breaks: true,
-                gfm: true,
-                headerIds: false  // los IDs los ponemos nosotros en el renderer
-            });
-
-            const html = marked.parse(cleaned);
-
-            // Breadcrumb
-            const breadcrumb = step.num
-                ? `<div class="step-breadcrumb">Paso ${step.num}</div>`
-                : '';
-
-            document.getElementById('md-render').innerHTML =
-                `<div class="md-body">${breadcrumb}${html}</div>`;
-
-            if (hasCalculator) {
-                initEmbeddedCalculator();
-            }
-
-            // Construir panel de imágenes
-            if (sidebarImagesData.length > 0) {
-                imagesToggleBtn.style.display = 'flex';
-                document.getElementById('images-count').textContent = sidebarImagesData.length;
-
-                let imgsHtml = '';
-                sidebarImagesData.forEach((img, idx) => {
-                    imgsHtml += `
-                    <div class="sidebar-img-card" id="${img.id}">
-                        <a href="${img.src}" target="_blank">
-                            <img src="${img.src}" alt="${img.text}" loading="lazy">
-                        </a>
-                        ${img.text ? `<div class="sidebar-img-caption">${img.text}</div>` : ''}
-                    </div>`;
-                });
-                imagesContainer.innerHTML = imgsHtml;
-            } else {
-                imagesToggleBtn.style.display = 'none';
-            }
-        }
-
-        // ─────────────────────────────────────────────
-        // PANEL LATERAL DE IMÁGENES
-        // ─────────────────────────────────────────────
-
-        function toggleImagesPanel() {
-            document.getElementById('images-panel').classList.toggle('open');
-        }
-
-        function openAndScrollToImage(imgId) {
-            const panel = document.getElementById('images-panel');
-            if (!panel.classList.contains('open')) {
-                panel.classList.add('open');
-            }
-
-            // Pequeño retardo para asegurar que el panel se abrió y el navegador puede scrollear
-            setTimeout(() => {
-                const imgEl = document.getElementById(imgId);
-                if (imgEl) {
-                    imgEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
-                    // Efecto de parpadeo suave para destacar la imagen
-                    imgEl.style.transition = 'box-shadow 0.3s, border-color 0.3s';
-                    imgEl.style.boxShadow = '0 0 0 2px var(--red)';
-                    setTimeout(() => {
-                        imgEl.style.boxShadow = 'none';
-                    }, 1500);
-                }
-            }, 300);
-        }
-
-        function initEmbeddedCalculator() {
-            const container = document.getElementById('calculator-345-container');
-            if (!container) return;
-
-            container.innerHTML = `
-<div class="calculator-345-collapsible" style="border: 1px solid var(--ink-faint); border-left: 4px solid var(--red); border-radius: 4px; margin: 2.5rem 0; font-family: var(--sans); overflow: hidden; background: var(--white); box-shadow: 0 4px 12px rgba(220,47,57,0.04);">
-    <button onclick="toggleCalculator()" style="width: 100%; display: flex; align-items: center; justify-content: space-between; padding: 1.1rem 1.25rem; background: rgba(220,47,57,0.03); border: none; cursor: pointer; text-align: left; font-family: var(--serif); font-size: 1.15rem; font-weight: 500; color: var(--ink); transition: background 0.15s; outline: none;">
-        <span style="display: flex; align-items: center; gap: 10px;">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--red)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block; margin: 0; vertical-align: middle;">
-                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-                <polyline points="14 2 14 8 20 8"></polyline>
-                <line x1="16" y1="13" x2="8" y2="13"></line>
-                <line x1="16" y1="17" x2="8" y2="17"></line>
-                <polyline points="10 9 9 9 8 9"></polyline>
-            </svg>
-            Herramienta interactiva: Calculadora de esquinas (3-4-5)
-        </span>
-        <div style="display: flex; align-items: center; gap: 12px;">
-            <span style="font-family:var(--mono); font-size:9.5px; font-weight:600; background:var(--red); color:var(--white); padding:3px 8px; border-radius:2px; letter-spacing:0.06em; flex-shrink:0;">HERRAMIENTA INTERACTIVA</span>
-            <svg id="calc-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--ink-mid)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="transition: transform 0.2s;">
-                <polyline points="6 9 12 15 18 9"></polyline>
-            </svg>
-        </div>
+        <div id="images-container" class="images-panel-content"></div>
+    </aside>
+    <button id="images-toggle-btn" onclick="toggleImagesPanel()" style="display: none;" aria-label="Abrir panel de imágenes">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+        <span id="images-count">0</span>
     </button>
-    <div id="calc-content" style="display: none; padding: 1.5rem; background: var(--white); border-top: 1px solid var(--ink-faint);">
-        <p style="font-size:13.5px; color:var(--ink-mid); margin-bottom:1.25rem; line-height:1.6;">Ajusta la longitud del lado corto (A) para obtener los lados exactos y la diagonal que garantizan un ángulo recto de 90°.</p>
-        
-        <div style="display:flex; align-items:center; gap:12px; margin-bottom:1.5rem; background: var(--paper); padding: 0.8rem 1rem; border-radius: 4px; border: 1px solid var(--ink-faint);">
-            <span style="font-size:13.5px; font-weight:500; min-width:90px; color:var(--ink);">Lado A (Corto):</span>
-            <input type="range" min="0.5" max="10" step="0.1" value="1.8" id="w-sl" style="flex:1; accent-color:var(--red); height:4px; cursor:pointer;">
-            <span id="w-sl-out" style="font-size:18px; font-weight:600; min-width:50px; text-align:right; color:var(--red);">1.80</span>
-            <span style="font-size:13px; color:var(--ink-light);">m</span>
-        </div>
-
-        <div class="calc-grid-layout">
-            <!-- Columna izquierda: Indicadores verticales -->
-            <div style="display:flex; flex-direction:column; gap:10px; justify-content: center;">
-                <div style="background:var(--paper); border:1px solid var(--ink-faint); border-left:4px solid #0F6E56; border-radius:2px; padding:0.75rem 1rem;">
-                    <div style="font-size:9.5px; text-transform:uppercase; color:var(--ink-light); letter-spacing:0.05em; font-family:var(--mono); font-weight:500;">Lado A (base 3)</div>
-                    <div id="w-rA" style="font-size:20px; font-weight:600; color:#0F6E56; margin:2px 0;">—</div>
-                    <div id="w-rAsub" style="font-size:10px; color:var(--ink-light);"></div>
-                </div>
-                <div style="background:var(--paper); border:1px solid var(--ink-faint); border-left:4px solid #185FA5; border-radius:2px; padding:0.75rem 1rem;">
-                    <div style="font-size:9.5px; text-transform:uppercase; color:var(--ink-light); letter-spacing:0.05em; font-family:var(--mono); font-weight:500;">Lado B (base 4)</div>
-                    <div id="w-rB" style="font-size:20px; font-weight:600; color:#185FA5; margin:2px 0;">—</div>
-                    <div id="w-rBsub" style="font-size:10px; color:var(--ink-light);"></div>
-                </div>
-                <div style="background:var(--paper); border:1px solid var(--ink-faint); border-left:4px solid var(--red); border-radius:2px; padding:0.75rem 1rem;">
-                    <div style="font-size:9.5px; text-transform:uppercase; color:var(--ink-light); letter-spacing:0.05em; font-family:var(--mono); font-weight:500;">Diagonal C (base 5)</div>
-                    <div id="w-rC" style="font-size:20px; font-weight:600; color:var(--red); margin:2px 0;">—</div>
-                    <div id="w-rCsub" style="font-size:10px; color:var(--ink-light);"></div>
-                </div>
-            </div>
-
-            <!-- Columna derecha: Triángulo SVG interactivo -->
-            <div style="display:flex; justify-content:center; align-items:center; background:var(--paper); padding:15px; border-radius:4px; border:1px solid var(--ink-faint); min-height: 220px;">
-                <svg id="w-trisvg" viewBox="0 0 440 260" xmlns="http://www.w3.org/2000/svg" style="max-width:380px; width:100%; height:auto; display:block;">
-                    <defs>
-                        <marker id="w-mA" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
-                            <path d="M0,0 L8,3 L0,6 Z" fill="#0F6E56"/>
-                        </marker>
-                        <marker id="w-mB" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
-                            <path d="M0,0 L8,3 L0,6 Z" fill="#185FA5"/>
-                        </marker>
-                        <marker id="w-mC" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
-                            <path d="M0,0 L8,3 L0,6 Z" fill="var(--red)"/>
-                        </marker>
-                    </defs>
-                    <line id="w-lineA" stroke="#0F6E56" stroke-width="2.5" stroke-linecap="round" marker-end="url(#w-mA)"/>
-                    <line id="w-lineB" stroke="#185FA5" stroke-width="2.5" stroke-linecap="round" marker-end="url(#w-mB)"/>
-                    <line id="w-lineC" stroke="var(--red)" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="7 4" marker-end="url(#w-mC)"/>
-                    <rect id="w-sq" fill="none" stroke="var(--ink-light)" stroke-width="1.5"/>
-                    <circle id="w-dotP" r="5" fill="var(--ink-light)"/>
-                    <circle id="w-dotQ" r="5" fill="#0F6E56"/>
-                    <circle id="w-dotR" r="5" fill="#185FA5"/>
-                    <text id="w-lblA" text-anchor="middle" font-size="15" font-weight="600" fill="#0F6E56" font-family="var(--sans)"/>
-                    <text id="w-lblB" text-anchor="end"    font-size="15" font-weight="600" fill="#185FA5" font-family="var(--sans)"/>
-                    <text id="w-lblC" text-anchor="start"  font-size="15" font-weight="600" fill="var(--red)" font-family="var(--sans)"/>
-                </svg>
-            </div>
-        </div>
-        
-        <div style="font-size:11.5px; color:var(--ink-mid); background:rgba(220,47,57,0.05); border-left:3px solid var(--red); padding:0.5rem 0.8rem; border-radius:2px; line-height:1.5;">
-            <strong>💡 Consejo de obra:</strong> Clava las estacas del replanteo en el lado A y B con las medidas indicadas. Mueve el cordel hasta que la diagonal entre ambas marcas mida exactamente el valor C para obtener un ángulo de 90° perfecto.
-        </div>
-    </div>
-</div>`;
-
-            // Exportar a window para que funcione con onclick en el HTML inyectado
-            window.toggleCalculator = function () {
-                const content = document.getElementById('calc-content');
-                const chevron = document.getElementById('calc-chevron');
-                if (content.style.display === 'none') {
-                    content.style.display = 'block';
-                    chevron.style.transform = 'rotate(180deg)';
-                    // Forzar dibujado del SVG al abrirse
-                    sl.dispatchEvent(new Event('input'));
-                } else {
-                    content.style.display = 'none';
-                    chevron.style.transform = 'rotate(0deg)';
-                }
-            };
-
-            const sl = document.getElementById('w-sl');
-            const slOut = document.getElementById('w-sl-out');
-
-            function fmt(v) { return v.toFixed(2); }
-
-            function setA(id, attrs) {
-                const el = document.getElementById(id);
-                for (let k in attrs) el.setAttribute(k, attrs[k]);
-            }
-
-            function setText(id, txt) {
-                document.getElementById(id).textContent = txt;
-            }
-
-            function drawTriangle(a, b) {
-                const W = 440, H = 260;
-                const padL = 68, padR = 40, padT = 24, padB = 42;
-                const maxW = W - padL - padR;
-                const maxH = H - padT - padB;
-                const sc = Math.min(maxW / a, maxH / b);
-                const dA = a * sc;
-                const dB = b * sc;
-                const ox = padL + (maxW - dA) / 2;
-                const oy = padT + (maxH - dB) / 2;
-
-                const Px = ox, Py = oy + dB;
-                const Qx = ox + dA, Qy = oy + dB;
-                const Rx = ox, Ry = oy;
-                const sq = 13;
-
-                setA('w-sq', { x: Px, y: Py - sq, width: sq, height: sq });
-                setA('w-lineA', { x1: Px + 6, y1: Py, x2: Qx - 8, y2: Qy });
-                setA('w-lineB', { x1: Px, y1: Py - 6, x2: Rx, y2: Ry + 8 });
-                setA('w-lineC', { x1: Qx - 6, y1: Qy - 6, x2: Rx + 6, y2: Ry + 6 });
-                setA('w-dotP', { cx: Px, cy: Py });
-                setA('w-dotQ', { cx: Qx, cy: Qy });
-                setA('w-dotR', { cx: Rx, cy: Ry });
-
-                setA('w-lblA', { x: Px + dA / 2, y: Py + 26 });
-                setText('w-lblA', 'A: ' + fmt(a) + ' m');
-
-                setA('w-lblB', { x: Px - 12, y: Py - dB / 2 + 5 });
-                setText('w-lblB', 'B: ' + fmt(b) + ' m');
-
-                setA('w-lblC', { x: (Qx + Rx) / 2 + 10, y: (Qy + Ry) / 2 - 8 });
-                setText('w-lblC', 'C: ' + fmt(Math.sqrt(a * a + b * b)) + ' m');
-            }
-
-            function update() {
-                const s = parseFloat(sl.value);
-                const f = s / 3;
-                const a = s, b = 4 * f, c = 5 * f;
-
-                setText('w-sl-out', fmt(s));
-                setText('w-rA', fmt(a) + ' m');
-                setText('w-rB', fmt(b) + ' m');
-                setText('w-rC', fmt(c) + ' m');
-                setText('w-rAsub', 'Factor ×' + fmt(f) + ' sobre base 3');
-                setText('w-rBsub', 'Factor ×' + fmt(f) + ' sobre base 4');
-                setText('w-rCsub', 'Factor ×' + fmt(f) + ' sobre base 5');
-
-                drawTriangle(a, b);
-            }
-
-            sl.addEventListener('input', update);
-            update();
-        }
-
-        // ─────────────────────────────────────────────
-        // PÁGINA INTRO
-        // ─────────────────────────────────────────────
-
-        function buildIntroHTML() {
-            return `
-    <div class="md-body">
-      <h1>Guía de autoconstrucción Guinea Ecuatorial</h1>
-      <p style="font-family:var(--mono);font-size:11.5px;color:var(--ink-light);border-bottom:1px solid var(--ink-faint);padding-bottom:1.5rem;margin-bottom:2.5rem">
-        Proyecto ADSIDEO Cooperación 2024 · Universitat Politècnica de València · Cátedra MADERAMEN
-      </p>
-
-      <h2>Contexto y motivación</h2>
-      <p>El 7 de marzo de 2021, la explosión del arsenal militar de Bata destruyó más de 700 viviendas y dejó miles de personas sin hogar. Desde entonces, la Cátedra MADERAMEN de la UPV trabaja en colaboración con comunidades locales y actores en Guinea Ecuatorial para responder a esta emergencia habitacional.</p>
-
-      <p>El proyecto ADSIDEO "Autoconstrucción sostenible y participativa de viviendas en Guinea Ecuatorial" es una iniciativa desarrollada en colaboración con instituciones locales: la Universidad Nacional de Guinea Ecuatorial (UNGE) y la ONG REMAR. La metodología combina investigación académica rigurosa con trabajo comunitario participativo basado en Desarrollo Comunitario Basado en Activos (ABCD).</p>
-
-      <p>Esta guía es el resultado de un proceso participativo de cuatro años desarrollado en colaboración directa con comunidades de la etnia fang para garantizar que fuera culturalmente pertinente, técnicamente segura y realmente replicable. No es un manual teórico, sino una herramienta práctica basada en experiencia real de construcción y en las necesidades específicas del contexto local.</p>
-
-      <blockquote><p>⚠️ <strong>Importante:</strong> Todas las recomendaciones estructurales o de seguridad incluidas en esta guía deben ser validadas por profesionales técnicos cualificados antes de su aplicación en proyectos reales. Esta guía proporciona orientaciones de buenas prácticas, pero no sustituye la consulta con arquitectos o ingenieros locales.</p></blockquote>
-
-      <h2>Qué es esta guía</h2>
-      <p>Un manual accesible para construir viviendas seguras, sostenibles y dignas usando materiales disponibles localmente, especialmente madera. Está diseñada para:</p>
-      <ul>
-        <li><strong>Comunidades fang</strong> que practican autoconstrucción participativa</li>
-        <li><strong>Carpinteros locales</strong> que buscan mejorar técnicas tradicionales</li>
-        <li><strong>Estudiantes de arquitectura</strong> de la UNGE y la AAUCA</li>
-        <li><strong>Cualquier persona</strong> que quiera entender cómo construir de forma participativa y sostenible</li>
-      </ul>
-
-      <p><strong>Principios clave:</strong> Ejecutable sin maquinaria especializada · Utiliza materiales locales · Respeta tradiciones constructivas · Replicable sin dependencia de expertos · Adaptada al clima tropical ecuatorial.</p>
-
-      <!-- LOGOS Y COLABORADORES -->
-      <div class="intro-partners">
-        <p class="intro-partners-label">En colaboración con</p>
-        <div class="intro-logos">
-          <a href="https://www.upv.es/entidades/ccd/" target="_blank" rel="noreferrer noopener" title="UPV + CCD">
-            <img src="Imagenes/LOGO_UPV+CCD.jpg" alt="UPV + CCD" loading="lazy">
-          </a>
-          <a href="https://calab.es/catedra-maderamen/" target="_blank" rel="noreferrer noopener" title="Cátedra MADERAMEN">
-            <img src="Imagenes/LOGO_MADERAMEN.png" alt="MADERAMEN" loading="lazy">
-          </a>
-          <a href="https://ungecampus.com/" target="_blank" rel="noreferrer noopener" title="Universidad Nacional de Guinea Ecuatorial">
-            <img src="Imagenes/LOGO_Universidad%20Nacional%20de%20Guinea%20Ecuatorial.png" alt="UNGE" loading="lazy">
-          </a>
-          <a href="https://remar.org/guinea-ecuatorial/" target="_blank" rel="noreferrer noopener" title="REMAR Guinea Ecuatorial">
-            <img src="Imagenes/LOGO_Remar.png" alt="REMAR" loading="lazy">
-          </a>
-        </div>
-      </div>
-
-      <!-- WHATSAPP -->
-      <div class="intro-whatsapp">
-        <div class="intro-whatsapp-body">
-          <div>
-            <div class="intro-whatsapp-label">Canal oficial</div>
-            <div class="intro-whatsapp-title">Mantente al día</div>
-            <p class="intro-whatsapp-desc">Síguenos en WhatsApp para recibir actualizaciones, nuevo contenido y información de campo en tiempo real.</p>
-          </div>
-          <a href="https://whatsapp.com/channel/0029VbDVV5lDDmFTkXy1qu0f"
-             target="_blank"
-             rel="noreferrer noopener"
-             class="intro-whatsapp-btn">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
-              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/>
-            </svg>
-            Unirse al canal
-          </a>
-        </div>
-      </div>
-
-      <h2>Cómo usar esta guía</h2>
-      <p>La guía está organizada en pasos constructivos secuenciales que van desde la preparación del terreno hasta el mantenimiento. Cada paso incluye recomendaciones técnicas, imágenes de referencia, detalles de montaje y errores a evitar.</p>
-
-      <p>Aunque está pensada para leerse de principio a fin, también puedes acceder directamente a cualquier paso desde el menú lateral. Todos los pasos se pueden consultar online o descargar en PDF para imprimir.</p>
-
-      <h2>Pasos de construcción</h2>
-
-      <div style="display:grid;gap:12px;margin:1.5rem 0">
-        ${STEPS.filter(s => !s.intro && !s.hidden).map(s => `
-          <div onclick="loadStep('${s.id}')"
-               style="padding:1rem 1.25rem;background:var(--white);border:1px solid var(--ink-faint);border-radius:2px;cursor:pointer;transition:border-color 0.15s;display:flex;align-items:center;gap:1rem;${!s.file && !s.upcoming ? 'opacity:0.4;cursor:default' : ''}"
-               onmouseover="this.style.borderColor='var(--red)'"
-               onmouseout="this.style.borderColor='var(--ink-faint)'">
-            <span style="font-family:var(--mono);font-size:22px;font-weight:500;color:var(--ink-faint);min-width:2.5rem">${s.num}</span>
-            <div>
-              <div style="font-weight:500;font-size:15px;color:var(--ink)">${s.label}</div>
-              ${s.upcoming ? '<div style="font-family:var(--mono);font-size:10px;color:var(--ink-light);margin-top:2px;text-transform:uppercase;letter-spacing:0.08em">En preparación</div>' : ''}
-              ${s.subsections ? '<div style="font-size:12.5px;color:var(--ink-light);margin-top:3px">' + s.subsections.join(' · ') + '</div>' : ''}
-            </div>
-          </div>`).join('')}
-      </div>
-    `;
-        }
-
-        // ─────────────────────────────────────────────
-        // MENÚ MÓVIL
-        // ─────────────────────────────────────────────
-
-        function toggleMenu() {
-            document.getElementById('sidebar').classList.toggle('open');
-            document.getElementById('overlay').classList.toggle('open');
-            document.body.classList.toggle('menu-open');
-        }
-
-        function closeMenu() {
-            document.getElementById('sidebar').classList.remove('open');
-            document.getElementById('overlay').classList.remove('open');
-            document.body.classList.remove('menu-open');
-        }
-
-        // ─────────────────────────────────────────────
-        // INIT
-        // ─────────────────────────────────────────────
-
-        document.addEventListener('DOMContentLoaded', () => {
-            buildNav();
-            loadStep('intro');
-            initScrollSpy();
-
-            // Si hay hash en la URL, cargar ese paso
-            const hash = window.location.hash.replace('#', '');
-            if (hash && STEPS.find(s => s.id === hash)) {
-                loadStep(hash);
-                setTimeout(() => {
-                    document.getElementById('wiki').scrollIntoView({ behavior: 'smooth' });
-                }, 300);
-            }
-        });
-    </script>
 </body>
-
 </html>

@@ -1,424 +1,297 @@
-# **Cerramiento**
+# 3 · Cerramiento
 
-[← 01. fundación](paso02_cimentacion.md) | [03. Cubierta →](paso04_cubierta.md)
+El cerramiento es el conjunto de elementos que sostienen y delimitan la vivienda: las paredes. En este sistema constructivo las paredes no son de bloque. Están formadas por una estructura de piezas verticales de madera, los **montantes**, que se apoyan sobre una pieza horizontal anclada al zócalo, el **durmiente**, y quedan atadas en la parte alta por el **zuncho superior**. Sobre el zuncho descansan las cerchas de la cubierta. El espacio entre montantes se cierra con **tablas de fachada** horizontales y solapadas.
 
-El cerramiento es el conjunto de elementos que forman las paredes de la vivienda. En este sistema constructivo, las paredes no son de bloque macizo: están formadas por una estructura de montantes verticales de madera que soporta el peso de la cubierta, y por tablas horizontales que cierran el espacio entre ellos.
+Este tipo de vivienda no es nuevo en Guinea Ecuatorial. La casa de madera sobre zócalo de bloque, la llamada vivienda *machimbrada* o *calabó*, se construye en el país desde hace décadas, y en obra se conoce como construcción *semipermanente*: zócalo de bloque y madera encima. Esta guía recoge ese saber y lo ordena para que la madera dure más.
 
-En el clima ecuatorial de Guinea Ecuatorial no se persigue un cerramiento hermético —la ventilación cruzada es necesaria y beneficiosa—, sino una barrera eficaz contra el agua de lluvia lateral y la protección de la madera frente a la humedad ascendente del suelo.
+En el clima ecuatorial el cerramiento no busca ser hermético: la ventilación cruzada es necesaria y beneficiosa. Lo que sí debe conseguir es una barrera eficaz contra la lluvia lateral, que aquí llega desde todos los ángulos, y mantener toda la madera separada de la humedad del suelo. El orden de montaje importa: primero se levanta el esqueleto completo (durmiente, montantes, zuncho superior y cordón inferior de cada cercha) y al final se colocan las tablas de fachada, que cierran la pared y la arriostran.
 
-> 🔑 **Regla de oro:** La madera nunca toca el suelo. El zócalo de hormigón existe precisamente para mantener toda la estructura de madera elevada y seca.
-
----
+> **REGLA DE ORO:** La madera nunca toca el suelo ni queda enterrada en hormigón. El zócalo existe para mantener toda la estructura de madera elevada, ventilada y seca.
 
 ## Estructura general
 
-Esta sección cubre tres elementos consecutivos que trabajan de forma solidaria:
+1. **DURMIENTE** — Pieza horizontal de madera que corona el zócalo de bloques, anclada a él con varilla roscada. Sirve de base a todos los montantes.
+2. **MONTANTES DE ESQUINA** — Los primeros montantes que se colocan. Marcan las esquinas de la vivienda y sirven de referencia para alinear el resto de la pared.
+3. **MONTANTES INTERMEDIOS** — Piezas verticales repartidas a lo largo del durmiente según el módulo estructural. Soportan la cubierta y reciben el clavado de las tablas.
+4. **ZUNCHO SUPERIOR** — Viga de madera que corona la cabeza de todos los montantes, los ata entre sí y reparte el peso de la cubierta en todo el perímetro.
+5. **CORDÓN INFERIOR** — Pieza horizontal inferior de cada cercha. Apoya sobre el zuncho superior, justo encima de un montante, y trabaja a tracción.
+6. **TABLAS DE FACHADA** — Tablas horizontales solapadas que cierran la pared, evacúan el agua de lluvia y arriostran los montantes.
 
-1. **DURMIENTE** — La pieza horizontal de madera que corona el zócalo y sirve de base a toda la estructura vertical.
-2. **MONTANTES** — Los elementos verticales de madera que soportan la cubierta y definen el módulo estructural.
-3. **TABLAS DE CERRAMIENTO** — Las tablas horizontales solapadas que cierran el espacio entre montantes y evacúan el agua de lluvia.
+## Herramientas y materiales
 
-<img src="imagenes/cerramiento.intro.png" width="500" alt="Esquema general del cerramiento" style="display: block; margin: auto;">
-<!-- PROMPT:
-ENCUADRE: Vista en perspectiva axonométrica de un tramo de pared de aproximadamente 3 metros de largo y altura completa. El cuadro muestra el sistema completo desde el zócalo de hormigón hasta el arranque de la cubierta.
-ESTADO: El cerramiento está terminado. Se distinguen claramente los tres niveles: el zócalo de bloques de hormigón en la parte baja, el durmiente de madera sobre el zócalo, los montantes verticales subiendo desde el durmiente y las tablas horizontales solapadas cerrando el espacio entre montantes.
-ROJO: El durmiente de madera, la pieza horizontal que separa el zócalo de hormigón de los montantes verticales.
-SIMPLIFICAR: No se muestra el interior de la vivienda ni la cubierta. Solo el cerramiento exterior.
--->
+### Medición y montaje
+- Cinta métrica y escuadra de carpintero
+- Nivel de burbuja y plomada
+- Cordel que no sea elástico *(en obra, cordón o lienza)*
+- Lápiz de carpintero
+- Martillo de carpintero y mazo
+- Sierra manual o de arco
+- Taladro o barrena, con brocas para madera y para hormigón
+- Llave fija del tamaño de las tuercas de anclaje
+- Formón
+- Andamio o caballetes de madera fabricados en obra, para trabajar a la altura del zuncho
 
----
+### Madera
+- Durmiente: madera dura local *(palo rojo, abín u otra de densidad equivalente)*, sección de referencia 8×8 cm
+- Montantes y zuncho superior: madera dura o semidura *(palo rojo para montantes; okume si queda protegido de la humedad)*, sección de referencia 8×8 cm
+- Cordón inferior de las cerchas: dos piezas por cercha, de la escuadría comercial habitual *(12×6 cm o 9×5 cm)*
+- Tablas de fachada *(en obra, tablillas)*: tabla serrada de okume u olón, de 18–25 mm de espesor, unos 20 cm de ancho y 3,00–3,20 m de largo
+- Listones para tornapuntas provisionales y puntales de apeo *(sirven tablas o restos de obra)*
 
-## **Herramientas y materiales necesarios**
+### Fijaciones
+- Varilla roscada con arandela y tuerca, para el anclaje del durmiente
+- Clavos de al menos 120 mm para montantes, zuncho y cordón inferior
+- Clavos para tablas de 50–60 mm, preferiblemente galvanizados
+- Clavos de hormigón *(para maderas muy duras, como el palo rojo, donde el clavo normal se dobla)*
+- Escuadras o pletinas metálicas de acero galvanizado, para esquinas y nudos principales
+- Trozos de varilla de acero de 6 mm, para atar las cerchas a los montantes
 
-### Para el durmiente
-- Madera de alta densidad —palo rojo u otra madera local de densidad equivalente— en sección mínima de 8×8 cm
-- Varillas de acero corrugado Ø 10 mm, cortadas a 25–30 cm, para los anclajes
-- Barrena o formón para perforar la madera
-- Martillo y clavos de al menos 120 mm
-- Tratamiento preventivo contra humedad: aceite de motor usado, alquitrán mineral o pintura asfáltica
-- Nivel de burbuja
+### Protección
+- Aceite de motor usado, para tratar contra la humedad la madera que queda cerca del zócalo
+- Guantes y brocha para aplicarlo
+- Lámina impermeable *(opcional; ver 3.6)*
 
-### Para los montantes
-- Palo rojo en sección 8×8 cm, cortado a la altura libre de la pared
-- Cinta métrica y cordel para el replanteo
-- Escuadra de carpintero
-- Martillo y clavos de al menos 120 mm
-- Nivel de burbuja o plomada
-- Escuadras metálicas de acero de 3 mm o pletinas de acero galvanizado *(recomendadas para los montantes de esquina)*
+<!-- TODO: Validar con el equipo técnico las secciones de referencia (8×8 cm para durmiente, montantes y zuncho) y el diámetro y la separación de las varillas roscadas de anclaje (propuesta: Ø10 mm, ver 3.1). -->
 
-### Para la viga de cubierta
-- Palo rojo u otra madera densa local, en sección **8×8 cm** —la misma que los montantes— cortado a la longitud de cada lado del perímetro
-- Clavos de al menos 120 mm
-- Escuadras metálicas de acero galvanizado *(recomendadas en las esquinas)*
-- Nivel de burbuja
-
-### Para las tablas de cerramiento
-- Tablas de madera local de grosor aproximado 1 cm, ancho a definir según disponibilidad local *(alternativa: tablas obtenidas por desbaste manual con azuela, de grosor irregular pero cara exterior plana)*
-- Clavos de longitud al menos el doble del grosor de la tabla
-- Martillo
-- Nivel de burbuja o cordel para mantener la horizontalidad de cada hilada
-
-<!-- TODO: Verificar con los aserraderos locales de Bata, Ebebiyín y Mongomo los formatos comerciales disponibles de tabla serrada: ancho, grosor y longitudes estándar. Las medidas de solape indicadas en esta guía deben ajustarse en función del formato real disponible. Verificar también la disponibilidad de palo rojo en sección 8×8 cm o los formatos de sección más próximos. -->
-
----
-<div style="page-break-after: always;"></div>
-
-# **Parte 1: Durmiente**
-
-## **Paso 1 · Preparación del durmiente**
+## 3.1 · Durmiente
 
 ### ¿Para qué sirve?
 
-El durmiente es la pieza de madera que corona el zócalo de bloques de hormigón. Cumple dos funciones simultáneas: sirve de base de anclaje para los montantes verticales y distribuye las cargas de la estructura de madera a lo largo de todo el perímetro del zócalo, evitando que se concentren en puntos aislados.
+El durmiente es la pieza de madera que corona el zócalo de bloques y sirve de base a los montantes. En obra también se le llama *fundamento de madera*. Cumple dos funciones: separa la madera de la pared del bloque y del hormigón, y reparte el peso de la estructura a lo largo de todo el zócalo para que no se concentre en puntos aislados.
 
-A diferencia del zuncho de hormigón armado —la solución convencional para rematar el zócalo—, el durmiente de madera simplifica la ejecución y aprovecha el trabajo de la carpintería local. Su correcta preparación antes de colocarlo es la clave de que funcione bien: una pieza mal anclada o húmeda desde el inicio se deteriora y puede comprometer toda la estructura.
+El durmiente se trata contra la humedad, se nivela en todo el perímetro y se ancla al zócalo con **varilla roscada**: una barra de acero con rosca en toda su longitud. La varilla atraviesa el durmiente, baja a una celda del bloque (el hueco interior del bloque) que se rellena de hormigón, y se aprieta por arriba con arandela y tuerca. Así el durmiente queda sujeto al zócalo sin que la madera quede metida en el hormigón.
+
+Un durmiente mal anclado o desnivelado se nota en toda la casa: los montantes no quedan verticales y el viento puede mover la estructura.
 
 ### Proceso
 
-1. Se corta el durmiente a las dimensiones del perímetro. Si es necesario empalmar dos piezas, el punto de empalme no debe coincidir con la posición de un montante: se deja siempre entre dos montantes, y el encuentro se refuerza con al menos un clavo de 120 mm pasando de una pieza a la otra.
-
-2. Con la pieza tumbada en el suelo, se marcan los puntos donde irán los anclajes metálicos: un anclaje en cada posición prevista de montante, y otro en los puntos intermedios si el módulo lo requiere.
-
-<img src="imagenes/cerramiento.1.1.png" width="500" alt="Preparación del durmiente" style="display: block; margin: auto;">
-<!-- PROMPT:
-ENCUADRE: Vista en perspectiva de la pieza de durmiente tumbada en el suelo. El cuadro muestra la pieza completa, de unos 2–3 metros de largo, con las marcas de anclaje ya señaladas y los agujeros perforados. A un lado se ven las varillas cortadas y preparadas.
-ESTADO: La preparación ha terminado. Los agujeros están perforados, las marcas de posición son visibles sobre la madera. Las varillas están al lado, listas para introducirse.
-ROJO: Los agujeros perforados en la cara superior del durmiente, con las varillas a su lado esperando ser introducidas.
-SIMPLIFICAR: No hay entorno de obra. Solo la pieza de madera y las varillas sobre el suelo.
--->
-
-3. Se perforan los agujeros con la barrena. El diámetro del agujero debe ser ligeramente mayor que el de la varilla para facilitar la introducción sin forzar la madera.
-
-4. Se introducen las varillas por los agujeros. El extremo inferior —el que quedará dentro del bloque de hormigón— se dobla en forma de gancho o cuña, igual que se hace con las esperas de la zapata: esto impide que el anclaje se extraiga hacia arriba una vez hormigonado.
-
-<img src="imagenes/cerramiento.1.2.png" width="300" alt="Detalle del anclaje en sección" style="display: block; margin: auto;">
-<!-- PROMPT:
-ENCUADRE: Sección transversal del encuentro entre el durmiente de madera y el bloque de hormigón. El cuadro muestra unos 30 cm de altura: el bloque con su hueco interior, la varilla pasando por el durmiente y el gancho en el extremo inferior dentro del hueco ya relleno de hormigón.
-ESTADO: El hormigón dentro del bloque ya ha fraguado. El gancho está bloqueado. El durmiente apoya sobre la cara superior del bloque.
-ROJO: La varilla completa, desde el gancho interior hasta el extremo que asoma por encima del durmiente.
-SIMPLIFICAR: Solo se muestra el bloque superior del zócalo y el durmiente. No se muestra el zócalo completo.
--->
-
-5. Se aplica tratamiento preventivo en toda la superficie del durmiente antes de colocarlo, prestando especial atención a la cara inferior que contactará con el hormigón: aceite de motor usado, alquitrán mineral o pintura asfáltica, si están disponibles localmente.
-
-6. Se coloca el durmiente sobre el zócalo, introduciendo las varillas hacia abajo para que caigan dentro de los huecos de los bloques.
-
-7. Se vierte hormigón fluido por el interior de los bloques que alojan las varillas hasta cubrir completamente el gancho. Se espera al menos 24 horas antes de continuar.
-
-8. Cuando las esperas verticales que vienen de la zapata asoman por encima del zócalo, deben atravesar también el durmiente: se perfora el agujero correspondiente en la madera y se introduce la varilla. Esta varilla conecta la zapata, el zócalo y el durmiente en una cadena vertical continua.
-
-<img src="imagenes/cerramiento.1.3.png" width="500" alt="Continuidad vertical de la armadura" style="display: block; margin: auto;">
-<!-- PROMPT:
-ENCUADRE: Sección transversal mostrando la continuidad vertical desde la zapata hasta el durmiente. El cuadro muestra unos 80 cm de altura: el suelo, el hormigón de la zapata, los bloques del zócalo y el durmiente encima.
-ESTADO: Todo ya colocado. La varilla de espera sube ininterrumpidamente desde la zapata, atraviesa el interior de los bloques del zócalo y pasa por el durmiente de madera.
-ROJO: La línea de armadura continua, de arriba abajo, que atraviesa todos los elementos.
-SIMPLIFICAR: Solo se muestra la sección. No hay entorno ni personas.
--->
+1. Se comprueba que la cara superior del zócalo, ya enfoscado, está plana y nivelada. Si tiene irregularidades, se corrigen con una capa fina de mortero y se deja endurecer antes de seguir.
+2. Se cortan las piezas del durmiente a la longitud de cada lado del perímetro. Si hace falta empalmar dos piezas, el empalme se hace a media madera (rebajando cada pieza a la mitad de su grosor para que encajen) y nunca debe coincidir con la posición de un montante. En los huecos de puerta el zócalo se interrumpe (ver 2.6), y el durmiente también: termina a cada lado del hueco, bajo el montante de jamba.
+3. Se trata toda la pieza con aceite de motor usado antes de colocarla, con especial cuidado en la cara inferior, que estará en contacto con el bloque, y en las testas (los cortes de los extremos), por donde la madera absorbe más agua.
+4. Se presenta el durmiente sobre el zócalo, enrasado con la cara exterior del muro, y se marcan los puntos de anclaje: uno a 20–30 cm de cada esquina y de cada extremo de pieza, y el resto repartidos a lo largo del lado, siempre en celdas de bloque y fuera de las posiciones previstas para los montantes.
+5. Se perfora el durmiente en cada punto marcado, con una broca algo mayor que la varilla, y se perfora o se abre la celda del bloque que queda debajo para que la varilla pueda bajar.
+6. Se introducen las varillas roscadas a través del durmiente hasta el fondo de la celda. El extremo inferior lleva una tuerca con arandela, o se dobla en forma de gancho, para que la varilla quede trabada en el hormigón y no pueda salir hacia arriba.
+7. Se rellenan con hormigón fluido las celdas que alojan las varillas, picándolo con una barra para que no queden huecos. Se espera a que el hormigón endurezca, al menos tres días.
+8. Se coloca arandela y tuerca en el extremo superior de cada varilla y se aprietan hasta que el durmiente quede firme contra el zócalo, sin aplastar la madera.
+9. Se comprueba con el nivel que el durmiente está horizontal en todo el perímetro y se trata con aceite cualquier corte o perforación hecha durante la colocación.
 
 ### A tener en cuenta
 
-El durmiente debe quedar perfectamente nivelado en todo el perímetro. Un desnivel en esta pieza afecta directamente a la verticalidad de todos los montantes. Si la cara superior del zócalo presenta irregularidades, se corrigen con una capa fina de mortero antes de colocar el durmiente, dejándola fraguar hasta que esté firme.
+> **ATENCIÓN:** No se empotra la madera en hormigón, ni siquiera envuelta en plástico. La madera se dilata y se contrae con la humedad: en menos de un año agrieta el hormigón y el enfoscado, el plástico termina rompiéndose y el agua queda atrapada contra la madera, que se pudre. Tampoco se clavan postes directamente en la tierra.
 
-La cara superior del durmiente debe quedar accesible y sin obstáculos: sobre ella apoyarán y se clavarán los montantes.
+El durmiente se coloca enrasado con la cara exterior del zócalo. Así la primera tabla de fachada puede montar unos centímetros sobre el zócalo y hacer de goterón (ver 3.6).
 
-> ⚠️ **Laguna a verificar en campo:** La disponibilidad de maderas de alta densidad con sección mínima de 8×8 cm en los aserraderos locales de Bata, Ebebiyín y Mongomo debe confirmarse antes de fijar las especificaciones del durmiente. La sección puede variar en función de los formatos comercialmente disponibles.
+Cuando es posible, los anclajes de las esquinas se sitúan en las mismas celdas que alojan las esperas del zócalo, que ya se rellenan de hormigón.
 
----
-<div style="page-break-after: always;"></div>
-
-# **Parte 2: Montantes**
-
-## **Paso 2 · Replanteo de los montantes**
+## 3.2 · Esquinas
 
 ### ¿Para qué sirve?
 
-El replanteo consiste en marcar sobre el durmiente la posición exacta de cada montante antes de empezar a colocarlos. El concepto más importante en esta fase es el **módulo**: la distancia constante de eje a eje entre montantes. Todo el replanteo del cerramiento parte de este módulo.
+Los montantes de esquina son las primeras piezas verticales de la pared. Marcan las cuatro esquinas de la vivienda y son la referencia para todo lo demás: a partir de ellos se alinean los montantes intermedios. Trabajan en dos direcciones a la vez, por eso se aploman y se refuerzan con más cuidado que el resto.
 
-Trabajar siempre a **eje** —no a cara de montante— garantiza que las tablas de cerramiento encajen sin ajustes entre montante y montante, y que la estructura sea regular en todo el perímetro.
-
-<!-- TODO: Confirmar con el equipo técnico el módulo definitivo del prototipo: 0,80 m o 1,00 m de eje a eje. Actualizar el documento una vez confirmado. Este dato condiciona también el dimensionado de las tablas de cerramiento y los huecos de puertas y ventanas. -->
+Un montante es cada pieza vertical de madera de la pared; en obra se le llama *pilar* o *columna*.
 
 ### Proceso
 
-1. Se marca sobre el durmiente la posición de cada montante. La medida del módulo se toma siempre de **eje a eje**. Se marca el centro de cada posición con un clavo pequeño o una línea de lápiz de carpintero.
-
-<img src="imagenes/cerramiento.2.1.png" width="500" alt="Replanteo de montantes sobre el durmiente" style="display: block; margin: auto;">
-<!-- PROMPT:
-ENCUADRE: Vista en planta del durmiente colocado sobre el zócalo, desde arriba. El cuadro muestra un tramo de unos 3 metros con varias marcas de eje ya trazadas.
-ESTADO: El replanteo está terminado. Se ven las líneas de lápiz de carpintero marcando el centro de cada posición de montante, con las cotas de módulo entre ellas.
-ROJO: Las marcas de eje de los montantes y las cotas de módulo entre ellas.
-SIMPLIFICAR: Solo se muestra el durmiente desde arriba. No hay entorno.
--->
-
-2. En las posiciones donde haya puerta o ventana no se coloca montante. Se marcan los límites del hueco sobre el durmiente y se indica en cada extremo la posición del **montante de jamba**: un montante doble o reforzado que recibirá la carpintería.
-
-<!-- TODO: Definir en detalle el tratamiento del hueco de puerta y ventana: dimensiones mínimas del montante de jamba, listón horizontal de cargadero, relación entre el ancho del hueco y el módulo. Esta información debe resolverse en paralelo con la decisión sobre el sistema de carpintería (paso 05 del outline). -->
-
----
-<div style="page-break-after: always;"></div>
-
-## **Paso 3 · Colocación de los montantes**
-
-### ¿Para qué sirve?
-
-Los montantes son los elementos verticales de palo rojo que soportan el peso de la cubierta y definen la estructura de la pared. Se apoyan y clavan sobre el durmiente y suben hasta encontrarse con la viga de cubierta en la parte superior.
-
-La clave de esta fase es conseguir que todos los montantes queden perfectamente verticales —aplomados— y alineados en el mismo plano. Un montante inclinado transmite las cargas de la cubierta de forma irregular y puede producir deformaciones en la estructura a lo largo del tiempo.
-
-### Proceso
-
-El proceso recomendado para uno o dos operarios es el siguiente: se colocan primero los dos montantes de esquina, se arriostran con la primera tabla horizontal, y sobre esa tabla fija se van añadiendo los montantes intermedios uno a uno. Este orden evita tener que sostener varias piezas a la vez sin apoyos.
-
-1. Se coloca el primer montante en una esquina. Se comprueba la verticalidad en las dos direcciones con la plomada o el nivel antes de clavar. Una vez verificado, se clava al durmiente con al menos dos clavos en diagonal desde cada cara del montante.
-
-<img src="imagenes/cerramiento.3.1.png" width="500" alt="Detalle del pie del montante" style="display: block; margin: auto;">
-<!-- PROMPT:
-ENCUADRE: Vista en perspectiva de detalle del pie de un montante apoyado sobre el durmiente. El cuadro muestra unos 40 cm de altura: la parte superior del durmiente y los primeros 30 cm del montante.
-ESTADO: El montante ya está clavado. Se ven los dos clavos en diagonal entrando desde la cara del montante hacia el durmiente. Una escuadra metálica refuerza la unión en la cara interior.
-ROJO: Los clavos en diagonal y la escuadra metálica.
-SIMPLIFICAR: No se muestra el zócalo ni el entorno. Solo el pie del montante y el durmiente.
--->
-
-2. Se coloca el segundo montante de esquina en el extremo opuesto del mismo lado. Se tensa un cordel entre los dos montantes a una altura fija —puede ser la primera tabla de cerramiento— para guiar la alineación de todos los intermedios.
-
-3. Se clava la primera tabla horizontal entre los dos montantes de esquina (ver Parte 3). Esta tabla actúa como arriostramiento provisional y garantiza que los montantes no se muevan mientras se añaden los siguientes.
-
-4. Con los dos montantes de esquina fijos y la primera tabla clavada, se van añadiendo los montantes intermedios uno a uno, alineándolos con el cordel antes de clavar.
-
-5. Al terminar cada lado, se comprueba que las diagonales de esa cara son iguales. Si las dos diagonales coinciden, los montantes están en escuadra.
+1. Se corta el pie del montante perfectamente a escuadra, para que apoye en toda su superficie sobre el durmiente. Si el corte queda torcido, entre la madera y el durmiente queda aire y la unión trabaja mal.
+2. Se presenta el montante en la esquina, sobre el durmiente, y se aploma en las dos direcciones con la plomada o el nivel. Aplomar es comprobar que la pieza está perfectamente vertical.
+3. Una vez aplomado, se sujeta con dos tornapuntas provisionales, una en cada dirección: listones inclinados clavados al montante por un extremo y a una estaca o al durmiente por el otro, que impiden que se mueva mientras se trabaja.
+4. Se clava el montante al durmiente con al menos dos clavos en diagonal desde cada cara. En maderas muy duras, como el palo rojo, se pretaladra un agujero algo más fino que el clavo o se usa clavo de hormigón.
+5. Se refuerza la unión con una escuadra metálica en el ángulo interior, atornillada o clavada al montante y al durmiente.
+6. Se repite la operación en las cuatro esquinas, comprobando de nuevo la verticalidad de cada una.
+7. Entre los dos montantes de esquina de un mismo lado se tensa un cordel a una altura fija, por la cara exterior. Este cordel guía sirve para alinear todos los montantes intermedios de esa pared.
 
 ### A tener en cuenta
 
-Los montantes de esquina trabajan en dos direcciones a la vez. Se clavan en las dos caras que dan al exterior y se refuerzan con escuadra metálica en el ángulo interior.
+Las tornapuntas provisionales se mantienen hasta que el zuncho superior y las tablas de fachada estén colocados. Hasta entonces, los montantes solo están sujetos por abajo.
 
-La unión clavada es la más sencilla, pero la más vulnerable al movimiento lateral. Se recomienda reforzar con escuadras metálicas al menos en los montantes de esquina.
+> **RECOMENDACIÓN:** Antes de colocar los montantes de esquina conviene tener ya marcadas sobre el durmiente las posiciones de todos los huecos y montantes (ver 3.3). Así se evita colocar una esquina y descubrir después que el reparto no cuadra.
 
-El pie del montante, en contacto con el durmiente, es el punto más expuesto a la humedad acumulada. Cuando la espera metálica que viene de la zapata asoma por encima del durmiente, el montante debe tener un agujero pasante que permita introducirla sin forzar la madera.
-
-> ✅ **Nota sobre el palo rojo:** El palo rojo no requiere tratamiento preventivo contra insectos xilófagos por su densidad y resistencia natural. La cara inferior del montante —en contacto con el durmiente y por tanto próxima a la humedad— puede recibir una capa de aceite de motor usado como medida adicional de precaución.
-
----
-<div style="page-break-after: always;"></div>
-
-# **Parte 3: Tablas de cerramiento**
-
-Las tablas horizontales cierran el espacio entre montantes. En clima ecuatorial, su función principal no es el aislamiento térmico ni acústico —la ventilación cruzada es necesaria y deseable—, sino la **evacuación del agua de lluvia lateral** y la **protección de la estructura de madera** frente a la humedad.
-
-Para cumplir esta función, las tablas se colocan solapadas entre sí y con una ligera inclinación hacia el exterior, de forma que el agua resbale por su cara exterior sin penetrar en la junta. Las tablas son además el elemento que **arriosta horizontalmente** la estructura: impiden que los montantes se inclinen y dan rigidez al conjunto del cerramiento.
-
----
-
-## **Paso 4 · Primera tabla: la tabla de arranque**
+## 3.3 · Montantes
 
 ### ¿Para qué sirve?
 
-La primera tabla tiene una función distinta al resto: no evacúa agua de lluvia directa, sino que evita que el agua que cae al suelo salpique hacia arriba y alcance el durmiente y los montantes. Es la pieza más expuesta a la humedad y, por eso, la que más se beneficia de una madera de alta densidad o de tratamiento preventivo.
+Los montantes intermedios completan la estructura de la pared. Soportan el peso de la cubierta, que les llega a través del zuncho superior, y reciben el clavado de las tablas de fachada. Se reparten a lo largo del durmiente según el **módulo estructural** de la vivienda: la distancia constante, medida de eje a eje, entre un montante y el siguiente.
+
+### El módulo
+
+El módulo se decide antes de empezar la obra, porque condiciona toda la vivienda: la posición de las puertas y ventanas, el largo de las tablas y la posición de las cerchas. Depende de tres cosas:
+
+- **El espesor de la tabla de fachada.** Cuanto más delgada es la tabla, más juntos deben ir los montantes. Con tablas finas y montantes muy separados, la pared queda flexible y las tablas se doblan.
+- **El largo de la tabla.** La tabla comercial mide 3,00–3,20 m. Una vez saneados los extremos, conviene que el módulo permita que cada tabla termine sobre un montante, sin desperdiciar madera.
+- **La posición de la cubierta.** Cada cercha debe apoyar justo encima de un montante. Por eso la separación entre cerchas es un múltiplo del módulo: lo habitual es una cercha cada dos montantes.
+
+| Espesor de la tabla de fachada | Separación entre montantes (de eje a eje) |
+|---|---|
+| 18–20 mm (tabla comercial actual) | 80 cm como referencia (75–80 cm) |
+| 24–25 mm o más | hasta 1 m |
+
+Esta guía toma como referencia un **módulo de 80 cm**, adecuado para la tabla comercial de 18–20 mm. Con ese módulo, las cerchas van cada dos montantes, a 1,60 m. Con tablas más gruesas y montantes a 1 m, las cerchas quedan a unos 2 m.
+
+<!-- TODO: Validar con el equipo técnico el módulo de 80 cm y la separación de cerchas de 1,60 m (dos módulos), coordinado con el capítulo 4. -->
 
 ### Proceso
 
-1. La primera tabla se coloca **horizontalmente**, directamente sobre el durmiente, sin inclinación. Su cara inferior debe rozar o estar muy próxima a la cara exterior del zócalo de hormigón, de modo que el agua que rebota desde el suelo no pueda entrar entre la tabla y el zócalo.
+1. **Primero se replantean los huecos.** Sobre el durmiente se marcan los límites de cada puerta y ventana según el plano. A cada lado del hueco irá un montante de jamba (ver más abajo).
+2. **Después se reparten los montantes.** Se mide el tramo que queda entre cada esquina y cada hueco, y entre hueco y hueco, y se divide en partes iguales lo más próximas posible al módulo. Se trabaja desde las esquinas hacia el interior, de modo que, si algún tramo resulta más corto, quede en el centro de la pared.
+3. Se marca el eje de cada montante sobre el durmiente con lápiz de carpintero o con un clavo pequeño. Las medidas se toman siempre de eje a eje, no de cara a cara.
+4. Se cortan todos los montantes a la misma altura, con el pie y la cabeza a escuadra.
+5. Se coloca cada montante sobre su marca, se aploma y se alinea con el cordel guía tensado entre los montantes de esquina. La cara exterior del montante debe rozar el cordel sin empujarlo.
+6. Se clava cada montante al durmiente, uno a uno, con al menos dos clavos en diagonal desde cada cara. Hasta que se coloque el zuncho, se sujetan con un listón provisional clavado en horizontal por la cara interior, a media altura, de esquina a esquina.
+7. Al terminar cada lado, se miden las dos diagonales de esa cara, de la base de un montante de esquina a la cabeza del otro. Si las dos diagonales coinciden, la pared está en escuadra. Si no coinciden, se corrige antes de seguir.
 
-<img src="imagenes/cerramiento.4.1.png" width="500" alt="Tabla de arranque sobre el durmiente" style="display: block; margin: auto;">
-<!-- PROMPT:
-ENCUADRE: Sección transversal del encuentro entre el zócalo, el durmiente y la primera tabla. El cuadro muestra unos 40 cm de altura: la parte superior del zócalo de hormigón, el durmiente encima y la primera tabla apoyada sobre él.
-ESTADO: La tabla ya está clavada. Se ve cómo vuela ligeramente hacia el exterior respecto al plano del muro, de modo que el agua de lluvia que rebota desde el suelo cae fuera del zócalo. Una flecha indica la dirección del agua.
-ROJO: La tabla de arranque y la dirección del agua que desvía hacia el exterior.
-SIMPLIFICAR: Solo se muestra la sección. No hay entorno ni personas.
--->
+### Huecos de puertas y ventanas
 
-2. La tabla de arranque se clava al durmiente y a cada montante que atraviesa, con al menos un clavo por montante.
+En los huecos no se coloca montante intermedio. Se resuelven así:
 
-Las tablas no deben tocar el suelo en ningún punto. Si el zócalo no es suficientemente alto y las tablas quedan muy próximas al nivel del suelo, se añade una hilada extra de bloques antes de colocar el durmiente.
+1. A cada lado del hueco se coloca un **montante de jamba**: el montante que forma el lateral del hueco y en el que se fijará el premarco de la puerta o ventana. Se coloca con el mismo cuidado que un montante de esquina.
+2. En la parte alta del hueco se coloca un **dintel**: una pieza horizontal de madera, clavada entre los dos montantes de jamba, que cierra el hueco por arriba.
+3. En las ventanas se coloca también un **umbral** o alféizar a la altura de la parte baja de la ventana. En las puertas no hay umbral de madera: el hueco llega hasta el suelo.
+4. Por encima del dintel y por debajo del umbral se colocan montantes cortos, en las posiciones del módulo, para que las tablas de fachada tengan dónde clavarse.
 
----
-<div style="page-break-after: always;"></div>
-
-## **Paso 5 · Tablas solapadas del cerramiento**
-
-### ¿Para qué sirve?
-
-A partir de la tabla de arranque, todas las tablas siguientes se colocan con **solape** e **inclinación hacia el exterior**. Este sistema —conocido como tablas a "teja" o a "clin"— imita el principio de las escamas o las tejas: cada tabla cubre la junta de la anterior, y la inclinación lleva el agua hacia la cara exterior antes de que pueda entrar.
-
-### Proceso
-
-1. Cada tabla nueva se apoya sobre la anterior. El solape mínimo recomendado es de **3–4 cm**. Antes de clavar, se inclina ligeramente la parte superior de la tabla hacia el exterior, de forma que el agua de lluvia caiga sobre la cara exterior de la tabla inferior sin entrar en la junta.
-
-<img src="imagenes/cerramiento.5.1.png" width="500" alt="Detalle del solape entre tablas" style="display: block; margin: auto;">
-<!-- PROMPT:
-ENCUADRE: Sección transversal del solape entre dos tablas horizontales. El cuadro muestra unos 20 cm de altura: la parte superior de la tabla inferior y la tabla superior ya clavada sobre ella, con la inclinación visible.
-ESTADO: La tabla superior ya está clavada. Se ve claramente el ángulo de inclinación hacia el exterior y cómo el agua resbalaría por la cara exterior de la tabla inferior sin entrar en la junta.
-ROJO: El ángulo de inclinación de la tabla superior y la dirección del agua que resbala hacia el exterior.
-SIMPLIFICAR: Solo la sección de las dos tablas. No hay entorno ni montante visible.
--->
-
-2. Se clava cada tabla en cada montante con al menos un clavo. El clavo debe atravesar la tabla nueva y entrar también en la tabla inferior para solidarizar el conjunto.
-
-3. Se comprueba la horizontalidad de cada hilada con un cordel tenso o un nivel antes de continuar con la siguiente.
-
-4. Las tablas deben ser **contrapeadas**: las juntas verticales entre tablas de una hilada no deben coincidir con las de la hilada contigua. Esto evita que se forme una junta abierta continua por la que pueda entrar el agua.
-
-5. Se sube hilada a hilada hasta llegar a la altura prevista de la viga de cubierta.
-
----
-<div style="page-break-after: always;"></div>
-
-## **Paso 6 · Esquinas y encuentros**
-
-### ¿Para qué sirve?
-
-En las esquinas exteriores, las tablas de las dos caras no pueden terminar simultáneamente en el mismo plano: quedaría una junta vertical continua por la que entraría el agua con facilidad. El encuentro de esquina resuelve este problema alternando el solapamiento entre hiladas.
-
-### Proceso
-
-1. Las tablas de una cara se prolongan hasta la esquina y cubren el canto del montante de esa cara.
-2. Las tablas de la cara perpendicular se clavan contra la cara exterior de las primeras, cubriendo el encuentro.
-3. Se alternan entre hiladas: en la hilada impar prolonga una cara, en la hilada par prolonga la otra. De este modo no hay ninguna junta continua de arriba abajo.
-
-<img src="imagenes/cerramiento.6.1.png" width="500" alt="Encuentro de esquina" style="display: block; margin: auto;">
-<!-- PROMPT:
-ENCUADRE: Vista en perspectiva exterior de la esquina de la vivienda, mostrando dos hiladas de tablas ya colocadas. El cuadro muestra unos 60 cm de cada cara, centrado en la esquina.
-ESTADO: Dos hiladas terminadas. En la hilada inferior, las tablas de la cara derecha cubren el canto del montante de esquina. En la hilada superior, son las tablas de la cara izquierda las que avanzan y cubren el encuentro, alternando el solape.
-ROJO: La hilada superior, que muestra la alternancia del solapamiento respecto a la hilada inferior.
-SIMPLIFICAR: Solo se muestra la esquina con dos hiladas. No hay entorno.
--->
-
----
-<div style="page-break-after: always;"></div>
-
-## **Paso 7 · Huecos de puertas y ventanas**
-
-### ¿Para qué sirve?
-
-En los puntos donde hay puerta o ventana, las tablas se cortan al llegar al límite del hueco y se clavan al montante de jamba. El hueco en sí no lleva tabla. Para recibir la carpintería, se instalan dos listones horizontales entre los montantes de jamba: uno en la parte alta —el dintel— y uno en la parte baja —el umbral, en el caso de las ventanas.
-
-### Proceso
-
-1. Las tablas de cerramiento se cortan a los límites del hueco y se clavan al montante de jamba. El corte debe ser limpio y perpendicular para que la junta con la carpintería quede bien cerrada.
-
-2. Se instala el **listón de dintel** entre los dos montantes de jamba a la altura proyectada de la parte superior de la puerta o ventana. Este listón debe quedar enrasado con el plano exterior del cerramiento.
-
-3. En el caso de las ventanas, se instala también el **listón de umbral** a la altura del alféizar. Para las puertas, el umbral es el suelo terminado.
-
-<img src="imagenes/cerramiento.7.1.png" width="500" alt="Hueco de ventana en el cerramiento" style="display: block; margin: auto;">
-<!-- PROMPT:
-ENCUADRE: Vista en perspectiva exterior del hueco de una ventana en el cerramiento. El cuadro muestra el hueco completo más unos 40 cm de cerramiento a cada lado y arriba y abajo.
-ESTADO: El hueco está formado. Los dos montantes de jamba flanquean el hueco. El listón de dintel horizontal cierra la parte superior y el listón de umbral la parte inferior. Las tablas de cerramiento llegan hasta los montantes de jamba y se cortan limpiamente en el plano del hueco.
-ROJO: Los listones horizontales de dintel y umbral.
-SIMPLIFICAR: No hay carpintería instalada aún. Solo el hueco formado por los montantes y los listones.
--->
-
-<!-- TODO: Definir en detalle el tratamiento del hueco una vez resuelta la carpintería del prototipo: dimensiones mínimas del montante de jamba, tolerancia entre el hueco de obra y la dimensión de la hoja, sistema de fijación del premarco. Ver paso 05 del outline. -->
-
----
-<div style="page-break-after: always;"></div>
-
-## **Paso 8 · La viga de cubierta**
-
-### ¿Para qué sirve?
-
-Una vez colocadas las tablas del cerramiento, los montantes tienen la cabeza libre: no hay ninguna pieza que los una entre sí por arriba. La viga de cubierta es la pieza horizontal de madera que cierra la parte alta de todos los montantes. Cumple dos funciones:
-
-- **Ata los montantes entre sí** para que no se abran ni se inclinen bajo el peso y el empuje de la cubierta.
-- **Recibe los caballos de la cubierta**: es el punto de apoyo sobre el que descansarán.
-
-Sin esta pieza, cada montante trabaja de forma aislada. Con ella, todo el perímetro superior de la pared queda solidarizado y preparado para recibir la cubierta de forma repartida.
-
-### Proceso
-
-1. Se corta la viga a la longitud de cada lado del perímetro. Si no se dispone de una pieza única de esa longitud, el empalme se hace siempre sobre un montante —nunca en un punto libre entre dos.
-
-2. Se apoya la viga sobre la cabeza de los montantes. La cara exterior de la viga queda enrasada con la cara exterior de los montantes: ni retranqueada hacia dentro ni sobresaliendo hacia fuera.
-
-<img src="imagenes/cerramiento.8.1.png" width="500" alt="Viga de cubierta apoyada sobre los montantes" style="display: block; margin: auto;">
-<!-- PROMPT:
-ENCUADRE: Vista en perspectiva de un tramo de cerramiento visto desde fuera y ligeramente desde arriba. El cuadro muestra unos 2 metros de pared: los montantes verticales llegan hasta arriba y la viga horizontal de cubierta acaba de apoyarse sobre ellos.
-ESTADO: La viga está apoyada pero aún no clavada. Se ve claramente cómo queda enrasada con la cara exterior de los montantes. La cara superior de la viga está libre —aún no hay caballo encima.
-ROJO: La viga de cubierta, de extremo a extremo del tramo.
-SIMPLIFICAR: No se muestra el interior ni la cubierta. Solo los montantes, las tablas del cerramiento y la viga recién apoyada.
--->
-
-3. Se clava la viga a cada montante con al menos dos clavos en diagonal. Los clavos entran desde la cara lateral de la viga hacia el interior del montante, cruzándose entre sí.
-
-4. En las esquinas, las vigas de los dos lados se empalman sobre el montante de esquina. La viga de un lado cubre el canto del montante; la del otro lado apoya contra ella. El empalme se refuerza con una escuadra metálica en la cara interior.
-
-<img src="imagenes/cerramiento.8.2.png" width="500" alt="Empalme de la viga de cubierta en la esquina" style="display: block; margin: auto;">
-<!-- PROMPT:
-ENCUADRE: Vista en perspectiva de la esquina superior de la estructura: el montante de esquina y las dos vigas de cubierta que llegan desde cada lado.
-ESTADO: Las dos vigas ya están clavadas. Una de ellas cubre el canto del montante de esquina; la otra apoya contra la cara de la primera. Una escuadra metálica refuerza el empalme en el ángulo interior.
-ROJO: La escuadra metálica y la línea de empalme de las dos vigas.
-SIMPLIFICAR: Solo el montante de esquina y los dos tramos de viga. No hay tablas del cerramiento ni cubierta.
--->
-
-5. Una vez colocada la viga en todo el perímetro, se comprueba con el nivel que la cara superior está horizontal. Cualquier desnivel en este punto afecta directamente a la regularidad de la cubierta.
+> **ATENCIÓN:** Si al repartir los montantes una ventana cae sobre un montante, ese montante se corta a la altura del hueco y se coloca un dintel que recoja la parte de arriba. Nunca se corta un montante que recibe una cercha: en ese caso se desplaza la ventana o se ajusta el reparto.
 
 ### A tener en cuenta
 
-> ⚠️ **Los caballos de la cubierta apoyan sobre la viga de cubierta, que corona la cabeza de los montantes.** El recorrido de cargas correcto es: caballo → viga de cubierta → montante → durmiente → zócalo. Los caballos no deben apoyar directamente sobre las tablas del cerramiento ni sobre el zuncho de hormigón.
+Todos los montantes deben quedar en el mismo plano. Un montante que sobresale o queda hundido obliga a forzar las tablas y deja juntas abiertas.
 
-<!-- TODO: Validar con el equipo técnico la sección mínima de la viga de cubierta en función de la separación entre montantes y las cargas previstas de la cubierta del prototipo. La sección de 8×8 cm se propone como valor de referencia. -->
+El pie del montante es el punto más expuesto a la humedad. Se trata con aceite de motor usado antes de colocarlo.
 
----
-<div style="page-break-after: always;"></div>
+## 3.4 · Zuncho superior
 
-## 🌿 **Tips específicos para el contexto de Guinea Ecuatorial**
+### ¿Para qué sirve?
 
-**1. La zona más vulnerable: la parte baja del cerramiento**
+El zuncho superior es la viga de madera que corona la cabeza de todos los montantes. Cumple dos funciones:
 
-El agua del suelo salpica hacia arriba y las primeras hiladas de tablas reciben más humedad que el resto. Se recomienda que las tres o cuatro primeras hiladas tengan un solape algo mayor —5–6 cm en lugar de 3–4— o que se utilicen maderas de mayor densidad en esa zona.
+- **Ata los montantes entre sí**, para que no se abran ni se inclinen bajo el peso de la cubierta y el empuje del viento.
+- **Reparte el peso de la cubierta** a lo largo de todo el perímetro de la pared.
 
-**2. Ventilación cruzada: una ventaja, no un defecto**
+Las cerchas apoyan directamente sobre el zuncho superior, nunca sobre las tablas de fachada ni sobre un zuncho de hormigón. El recorrido del peso es siempre el mismo: cercha, zuncho superior, montante, durmiente, zócalo y zapata.
 
-El cerramiento de tablas solapadas no es hermético: las juntas permiten cierta ventilación natural entre el interior y el exterior. En clima ecuatorial esto es una ventaja. En ningún caso se deben sellar las juntas con materiales que impidan completamente el paso del aire.
+### Proceso
 
-**3. Revoco del zócalo**
+1. Se cortan las piezas del zuncho a la longitud de cada lado del perímetro. Si hace falta empalmar, el empalme se hace siempre sobre la cabeza de un montante, nunca en un punto libre entre dos.
+2. Se apoya el zuncho sobre la cabeza de los montantes, con su cara exterior enrasada con la cara exterior de los montantes.
+3. Se clava el zuncho a cada montante con al menos dos clavos en diagonal, cruzados entre sí.
+4. En las esquinas, la pieza de un lado cubre la cabeza del montante de esquina y la del otro lado apoya contra ella. El encuentro se refuerza con una escuadra metálica en el ángulo interior.
+5. Una vez colocado en todo el perímetro, se comprueba con el nivel que la cara superior del zuncho está horizontal. Cualquier desnivel en este punto se traslada a la cubierta.
 
-Los bloques de hormigón de producción local suelen ser porosos y de calidad variable. Un revoco de mortero en proporción 1:3 —una parte de cemento por tres de arena— aplicado sobre las caras exteriores del zócalo mejora su impermeabilidad y prolonga su vida útil. Se aplica con llana en una capa de 1 a 1,5 cm, una vez el zócalo ha fraguado completamente.
+### A tener en cuenta
 
-**4. Tratamiento preventivo de las tablas**
+Con el zuncho colocado, los montantes ya están atados por abajo y por arriba, pero todavía pueden moverse de lado. Las tornapuntas y los listones provisionales se mantienen hasta que estén colocadas las tablas de fachada.
 
-Antes de colocar las tablas, se recomienda aplicar una capa de aceite de motor usado o alquitrán en la cara inferior de cada tabla —la que estará en contacto con la junta. La cara exterior puede dejarse sin tratar si la madera es de alta densidad, o tratarse con aceite si es una madera más blanda o de densidad media.
+## 3.5 · Cordón inferior
 
-<!-- TODO: Documentar en la próxima misión de campo los productos de tratamiento de la madera disponibles comercialmente en Guinea Ecuatorial —Bata, Ebebiyín— e incorporar nombres locales y precios orientativos a la guía definitiva. -->
+### ¿Para qué sirve?
 
-**5. Mantenimiento periódico del cerramiento**
+Una cercha (en obra también llamada *caballo*) es la estructura triangular de madera que forma la cubierta. Tiene un **cordón inferior**, la pieza horizontal de abajo; dos **cordones superiores**, las piezas inclinadas que dan la pendiente al tejado; un **pendolón**, la pieza vertical central; y piezas interiores que forman triángulos. Toda la cercha se describe en el capítulo 4.
 
-Las tablas de madera en clima húmedo pueden deformarse o agrietarse con el tiempo. Se recomienda una revisión visual anual del cerramiento, prestando especial atención a las zonas bajas —mayor exposición al agua— y a las esquinas —mayor complejidad de encuentro. Una tabla deteriorada puede reemplazarse individualmente sin necesidad de desmontar el conjunto.
+El cordón inferior se coloca como parte del cerramiento porque es lo que une las dos paredes enfrentadas. Es el elemento de **tracción** de la cercha: el peso de la cubierta tiende a abrir los cordones superiores hacia fuera, y el cordón inferior, tirando de sus dos extremos, impide que la cercha se abra y empuje las paredes.
 
-**6. Organización del trabajo**
+Se construye como una **pieza en sándwich**: dos piezas paralelas con un hueco entre ellas, en el que después se encajan y clavan el pendolón y las piezas interiores de la cercha. Así las uniones se hacen con clavos que atraviesan las dos piezas exteriores, sin necesidad de herrajes.
 
-El cerramiento puede ser montado por una o dos personas si se sigue el proceso de dos montantes de esquina más primera tabla antes de añadir los intermedios. Este orden garantiza que la estructura no requiera ser sujetada por varios operarios simultáneamente.
+### Proceso
 
-**7. Un caballo de cubierta antes de cerrar todo el perímetro**
+1. **Se comprueba la posición.** Cada cordón inferior descansa sobre el zuncho superior justo en el punto donde debajo hay un montante. Con el módulo de 80 cm, las cerchas van cada dos montantes. Las posiciones se marcan sobre el zuncho en las dos paredes enfrentadas, una frente a otra.
+2. **Se cortan las dos piezas** de cada cordón a la longitud entre las caras exteriores de las dos paredes. El cordón inferior no vuela más allá de la pared: el alero lo forman los cordones superiores (ver capítulo 4).
+3. **Se marcan los nudos** en las dos piezas: el centro, donde irá el pendolón, y los puntos donde llegarán las piezas interiores. Todas las cerchas se marcan igual, usando la primera como plantilla.
+4. **Se suben las dos piezas** y se apoyan sobre el zuncho, una a cada lado de la línea de la cercha, dejando entre ellas el hueco para el pendolón y las piezas interiores. Se mantienen separadas con tacos de madera del mismo grosor que esas piezas, clavados en los extremos y en los puntos de nudo.
+5. **Se fija cada extremo** al zuncho superior con clavos en diagonal y, en los nudos de apoyo, con una pletina o escuadra metálica.
+6. **Se ata la cercha al montante contra el viento.** Un trozo de varilla de acero de 6 mm se clava a la cara del montante, por debajo del zuncho, se sube por encima del zuncho y se dobla y clava sobre el cordón inferior. Así el viento no puede levantar la cubierta.
+7. **Se apea el cordón.** Mientras la cercha no está completa, el cordón inferior no trabaja todavía y se dobla por su propio peso. Se sujeta con uno o varios puntales provisionales desde el suelo, que se mantienen hasta que la cercha entera está montada.
 
-En el prototipo construido se ha observado que conviene levantar los pilares clave —esquinas y puntos que van a recibir un caballo— y montar sobre ellos **un primer caballo completo** de la cubierta antes de terminar todas las tablas de cerramiento del perímetro. Ese primer caballo fija en obra la longitud y la geometría reales de la cubierta, y sirve de referencia rígida para aplomar el resto de pilares. Solo entonces se completan las tablas de cerramiento en todo el perímetro: al clavarse en todos los pilares a la vez, arriostran el conjunto como una unidad rígida y evitan que los pilares pandeen lateralmente mientras la obra sigue en marcha —algo que el amarre solo por arriba (viga de cubierta) y por abajo (durmiente) no garantiza por sí solo. *(Ver [paso04_cubierta.md](paso04_cubierta.md), Paso 6.)*
+### A tener en cuenta
 
-<!-- TODO: Consultar con carpinteros locales en la próxima misión de campo si existen técnicas tradicionales fang de solape o protección de junta que pudieran integrarse en este sistema. La documentación de esas prácticas puede enriquecer la guía y mejorar su aceptación cultural. -->
+> **REGLA DE ORO:** Cada cercha apoya sobre el zuncho justo encima de un montante. Si una cercha cae entre dos montantes, el zuncho se dobla bajo su peso.
 
----
+El extremo del cordón inferior queda en la vertical del montante, sin volar hacia fuera. Si el cordón se prolonga para hacer el alero, el apoyo deja de coincidir con el nudo y la pieza trabaja mal.
 
-## Resumen: comprobaciones antes de avanzar
+Las dos piezas del sándwich deben quedar en el mismo plano que el resto de la cercha. Una pieza interior desplazada hacia delante o hacia atrás tuerce la unión y puede partirla.
 
-Antes de pasar a la cubierta, verificar que se han completado correctamente estos puntos:
+## 3.6 · Tablas fachada
 
-- [ ] El durmiente está nivelado en todo el perímetro y bien anclado al zócalo.
-- [ ] Las esperas verticales que vienen de la zapata atraviesan el durmiente y los huecos de los bloques han sido rellenados con hormigón fluido.
-- [ ] Todos los montantes están aplomados —verticales— en las dos direcciones.
-- [ ] Los montantes de esquina están reforzados con escuadras metálicas en el ángulo interior.
-- [ ] La comprobación de diagonales de cada cara confirma que los montantes están en escuadra.
-- [ ] Las tablas de cerramiento están solapadas y con inclinación hacia el exterior en todas las hiladas.
-- [ ] Las juntas verticales entre tablas están contrapeadas: no hay juntas continuas de arriba abajo.
-- [ ] Las esquinas alternan el solapamiento entre hiladas: no hay junta vertical abierta en la esquina.
-- [ ] Los huecos de puerta y ventana están formados por montantes de jamba y listones horizontales de dintel y umbral.
-- [ ] Las tablas no tocan el suelo en ningún punto.
-- [ ] La viga de cubierta está colocada en todo el perímetro, clavada a cada montante y nivelada en su cara superior.
-- [ ] Los empalmes de la viga de cubierta coinciden siempre sobre un montante, nunca en un punto libre entre dos.
-- [ ] Las esquinas de la viga están reforzadas con escuadras metálicas.
+### ¿Para qué sirve?
 
----
+Las tablas de fachada (en obra, *tablillas*) cierran la pared. Se colocan horizontales, solapadas y con una ligera inclinación hacia el exterior, como las tejas: cada tabla cubre la junta de la que tiene debajo, y el agua de lluvia lateral resbala por la cara exterior sin entrar. Al secarse, la madera merma, y el solape evita que se abran rendijas visibles.
 
-## ⏭️ Siguiente paso: Cubierta
+Además de cerrar la pared, las tablas **arriostran los montantes**: al estar clavadas a todos ellos, impiden que la estructura se incline de lado. Cuando las tablas están colocadas, se pueden retirar las tornapuntas y listones provisionales.
 
-Una vez terminado el cerramiento —montantes aplomados, tablas colocadas y viga de cubierta fijada en todo el perímetro— se procede a la estructura de la cubierta.
+### Proceso
 
-[← 01. fundación](paso02_cimentacion.md) | [03. Cubierta →](paso04_cubierta.md)
+1. **Se sanean las tablas.** Las tablas no vienen ajustadas del aserradero. Se cortan unos 5 cm en cada extremo para eliminar las testas rajadas, y se tratan con aceite, sobre todo las que irán en la parte baja de la pared.
+2. **Se coloca la tabla de arranque.** La primera tabla se clava a los montantes de modo que su borde inferior monte unos centímetros sobre el zócalo y sobresalga ligeramente de su cara exterior. Así hace de **goterón**: el agua que escurre por la pared cae fuera del zócalo y no llega a la junta entre el zócalo y el durmiente. La tabla de arranque nunca toca el suelo.
+3. **Se colocan las tablas siguientes de abajo arriba.** Cada tabla nueva monta sobre la anterior con un solape mínimo de 3–4 cm. La parte alta de cada tabla queda ligeramente inclinada hacia el exterior.
+4. **Se clava cada tabla en cada montante** con al menos un clavo. El clavo atraviesa la tabla nueva por la zona del solape y entra también en la tabla de debajo. En maderas muy duras se pretaladra el agujero.
+5. **Se alternan las juntas.** Los extremos de las tablas terminan siempre sobre un montante, y las juntas de una hilada no coinciden con las de la hilada de arriba ni con las de la de abajo. Así no se forma ninguna junta vertical continua por la que entre el agua.
+6. **Se comprueba cada hilada** con el nivel o con un cordel tenso antes de seguir con la siguiente.
+7. **Se sube hasta el zuncho superior.** La última hilada cubre la cara exterior del zuncho.
 
+### Esquinas
+
+En las esquinas exteriores, las tablas de las dos caras no pueden terminar en el mismo plano: quedaría una junta vertical abierta de arriba abajo. Se resuelve alternando el solape entre hiladas:
+
+1. En una hilada, las tablas de una cara se prolongan hasta cubrir el canto del montante de esquina.
+2. Las tablas de la otra cara se clavan contra ellas, cubriendo el encuentro.
+3. En la hilada siguiente se invierte el orden: prolonga la otra cara.
+
+### Huecos de puertas y ventanas
+
+Las tablas se cortan al llegar al montante de jamba, con un corte limpio y perpendicular, y se clavan a él. Por encima del dintel y por debajo del umbral continúan clavadas a los montantes cortos. La tabla que queda justo encima del dintel debe volar un poco sobre él para que el agua no escurra hacia la carpintería.
+
+### A tener en cuenta
+
+> **ALTERNATIVA LOCAL:** El sistema habitual en el país es la tabla solapada y clavada. El machihembrado (tablas con ranura y lengüeta que encajan entre sí) también es válido, pero cuesta aproximadamente el doble, exige llevar la madera a una carpintería y necesita tablas más gruesas.
+
+> **RECOMENDACIÓN:** En zonas muy expuestas a la lluvia con viento se puede colocar una lámina impermeable por detrás de las tablas, clavada a los montantes antes de empezar a entablar. Es una barrera de reserva frente a la lluvia batida y frente a futuras roturas. La lámina no debe impedir que la cara interior de las tablas se ventile.
+
+Los clavos se oxidan con el tiempo y los nudos se aflojan. Siempre que sea posible se usan clavos galvanizados, y se revisan en el mantenimiento (capítulo 6).
+
+## Consejos para Guinea Ecuatorial
+
+### Elegir la madera según su función
+
+La madera dura y pesada (palo rojo, abín) se reserva para el durmiente y los montantes, que son los elementos más cercanos a la humedad. El okume es la madera habitual para las tablas de fachada: es ligera, soporta bien la humedad y los insectos no la atacan con facilidad. Bien protegido del agua, el okume también sirve para montantes y cerchas. El olón se usa igualmente para tablas, pero conviene clavarlo cuando todavía tiene humedad: seco se vuelve muy duro y los clavos no entran sin máquina.
+
+### Comprar la tabla pensando en el módulo
+
+La tabla comercial mide 3,00–3,20 m de largo. Antes de fijar el módulo conviene comprobar en el aserradero el largo y el espesor reales de la tabla que se va a usar. Hoy la tabla más común tiene 18 mm: con ella los montantes no deben separarse más de 80 cm. Si se consiguen tablas de 24–25 mm, la separación puede llegar a 1 m.
+
+### Clavar madera muy dura
+
+El palo rojo es tan duro que el clavo normal se dobla y el tornillo no entra. Se pretaladra con una broca algo más fina que el clavo o se usa clavo de hormigón. Clavar a la fuerza puede rajar la pieza o dañar la que está debajo.
+
+### La parte baja de la pared es la más castigada
+
+El agua que rebota del suelo moja las primeras hiladas mucho más que el resto. Se recomienda que las tres o cuatro primeras hiladas tengan un solape algo mayor, de 5–6 cm, y que se usen ahí las tablas de mejor calidad.
+
+### Ventilación cruzada
+
+El cerramiento de tablas solapadas no es hermético, y en este clima eso es una ventaja. Las juntas no se sellan con materiales que impidan el paso del aire.
+
+### Una cercha de referencia
+
+En obra resulta útil montar una primera cercha completa sobre los montantes de esquina y los montantes clave antes de completar todo el perímetro. Esa cercha fija la geometría real de la cubierta y sirve de referencia rígida para aplomar el resto de montantes.
+
+### Organización del trabajo
+
+El cerramiento puede montarlo un equipo de dos personas siguiendo el orden de esta guía: esquinas aplomadas y sujetas con tornapuntas, cordel guía, montantes intermedios, zuncho y cordones inferiores. Para subir y apoyar los cordones inferiores conviene contar con una tercera persona.
+
+## Comprobaciones antes de avanzar
+
+- [ ] El durmiente está tratado, nivelado en todo el perímetro y anclado con varilla roscada, arandela y tuerca apretada.
+- [ ] Ninguna pieza de madera está enterrada ni empotrada en hormigón.
+- [ ] Los montantes tienen el pie cortado a escuadra y están clavados al durmiente.
+- [ ] Los montantes de esquina están aplomados en las dos direcciones y reforzados con escuadra metálica en el ángulo interior.
+- [ ] Todos los montantes intermedios están alineados con el cordel guía y repartidos según el módulo.
+- [ ] Las diagonales de cada cara coinciden.
+- [ ] Los huecos de puertas y ventanas tienen montantes de jamba, dintel y, en las ventanas, umbral.
+- [ ] El zuncho superior está clavado a todos los montantes, con los empalmes sobre un montante y las esquinas reforzadas, y su cara superior está nivelada.
+- [ ] Cada cordón inferior apoya sobre el zuncho justo encima de un montante, sin volar hacia fuera, y está atado al montante.
+- [ ] Los cordones inferiores siguen apeados con puntales hasta que se monten las cerchas completas.
+- [ ] Las tablas de fachada están solapadas, inclinadas hacia el exterior y con las juntas alternas sobre montante.
+- [ ] La tabla de arranque monta sobre el zócalo y hace de goterón; ninguna tabla toca el suelo.
+- [ ] Las esquinas alternan el solape entre hiladas.
+
+## Siguiente paso
+
+**4 · Cubierta** — Sobre los cordones inferiores ya apoyados en el zuncho superior se levantan las cerchas completas, los rastreles y la chapa de zinc.

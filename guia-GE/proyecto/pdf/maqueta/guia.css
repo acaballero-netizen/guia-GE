@@ -1,0 +1,502 @@
+/* ═══════════════════════════════════════════════════════════
+   Maqueta A4 de la guía · réplica del diseño de Affinity (guia guinea.pdf)
+   La genera generar_pdf.py a partir de docs/*.md. No editar el HTML generado.
+   ═══════════════════════════════════════════════════════════ */
+
+:root {
+    --rojo: #DC2F39;
+    --marron: #6B4D38;
+    --crema: #F6EFE4;
+    --crema-claro: #FAF6EF;
+    --rosa: #FBEAEC;
+    --tinta: #000;
+}
+
+/* ─── Páginas ─────────────────────────────────────────────── */
+@page {
+    size: A4;
+    margin: 27mm 12mm 24mm 12mm;
+    background: url(filetes.svg) no-repeat -12mm -27mm / 210mm 297mm;
+
+    @bottom-left {
+        content: "UPV · CÁTEDRA MADERAMEN · UNGE";
+        font: 300 7.5pt Montserrat, sans-serif;
+        letter-spacing: 0.02em;
+        vertical-align: top;
+        padding-top: 7.6mm;
+    }
+    @bottom-right {
+        content: counter(page);
+        font: 300 7.5pt Montserrat, sans-serif;
+        vertical-align: top;
+        padding-top: 7.6mm;
+    }
+}
+
+/* Páginas sin cabecera ni pie: portada (se sustituye), créditos, presentación, índice */
+@page limpia {
+    background: none;
+    @bottom-left { content: none; }
+    @bottom-right { content: none; }
+}
+
+/* Apertura de capítulo: a sangre, con el fondo de acuarela */
+@page apertura {
+    margin: 0;
+    background: none;
+    @bottom-left { content: none; }
+    @bottom-right { content: none; }
+}
+
+/* ─── Base ────────────────────────────────────────────────── */
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body {
+    margin: 0;
+    font-family: Montserrat, sans-serif;
+    font-size: 10pt;
+    line-height: 1.32;
+    color: var(--tinta);
+    text-align: justify;
+    hyphens: auto;
+    orphans: 3;
+    widows: 3;
+}
+.cuerpo { padding: 0 8mm; }
+p { margin: 0 0 3mm; }
+strong { font-weight: 700; }
+em { font-style: italic; }
+a { color: inherit; text-decoration: none; }
+
+.salto { break-before: page; }
+.salto-izq { break-before: left; }
+.salto-der { break-before: right; }
+
+/* ─── Títulos ─────────────────────────────────────────────── */
+h1, h2, h3, h4 { text-align: left; hyphens: manual; break-after: avoid; }
+
+h2.titulo {
+    font-size: 24pt;
+    font-weight: 500;
+    line-height: 1.15;
+    margin: 0 0 6mm;
+    position: relative;
+}
+h2.titulo .n { color: var(--rojo); }
+
+h3 {
+    font-size: 13pt;
+    font-weight: 400;
+    color: var(--rojo);
+    margin: 6mm 0 2mm;
+}
+h4 {
+    font-size: 11pt;
+    font-weight: 600;
+    color: var(--rojo);
+    margin: 4.5mm 0 1.5mm;
+}
+h2.titulo + h3, h2.titulo + .lema + h3 { margin-top: 0; }
+
+.lema {
+    font-size: 11pt;
+    color: var(--marron);
+    margin: -3mm 0 5mm;
+}
+.lema em { font-style: italic; }
+
+.marca { position: absolute; font-size: 1pt; color: #fff; left: 0; top: 0; }
+
+/* ─── Listas ──────────────────────────────────────────────── */
+ol, ul { margin: 0 0 3.5mm; padding: 0; list-style: none; }
+li { position: relative; break-inside: avoid; }
+li > p { margin: 0 0 1.5mm; }
+
+ol { counter-reset: item; padding-left: 9mm; }
+ol > li { counter-increment: item; margin-bottom: 2mm; }
+ol > li::before {
+    content: counter(item);
+    position: absolute;
+    left: -9mm;
+    width: 6.5mm;
+    top: -2.2pt;
+    text-align: right;
+    font-size: 14pt;
+    font-weight: 500;
+    font-style: italic;
+    color: var(--rojo);
+}
+ol ol { margin-top: 1.5mm; }
+ol ol > li::before { content: counters(item, "."); font-size: 12pt; }
+
+ul { padding-left: 5mm; }
+ul > li { margin-bottom: 1.4mm; }
+ul > li::before {
+    content: "";
+    position: absolute;
+    left: -4.4mm;
+    top: 1.35mm;
+    width: 1.7mm;
+    height: 1.7mm;
+    background: var(--rojo);
+}
+
+/* ─── Tablas ──────────────────────────────────────────────── */
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin: 3mm 0 5mm;
+    font-size: 8pt;
+    line-height: 1.25;
+    border-radius: 3mm;
+    overflow: hidden;
+    text-align: center;
+    break-inside: auto;
+    box-shadow: 0 0 0 0.3pt #e9dfcf;
+}
+thead { display: table-header-group; }
+th {
+    background: var(--rojo);
+    color: #fff;
+    font-weight: 700;
+    padding: 2.4mm 2mm;
+}
+td { padding: 2.6mm 2mm; vertical-align: middle; }
+tbody tr:nth-child(even) td { background: var(--crema-claro); }
+tr { break-inside: avoid; }
+td:first-child { font-weight: 500; }
+
+/* ─── Cajas de aviso ──────────────────────────────────────── */
+.aviso {
+    border-radius: 4mm;
+    padding: 4mm 7mm 3.5mm;
+    margin: 4.5mm 0;
+    break-inside: avoid;
+    background: var(--crema);
+    text-align: left;
+}
+.aviso p:last-child { margin-bottom: 0.5mm; }
+.aviso-etq {
+    font-size: 10.5pt;
+    font-weight: 500;
+    text-transform: uppercase;
+    color: var(--marron);
+    margin-bottom: 1.6mm;
+    letter-spacing: 0.01em;
+}
+.aviso-atencion { background: var(--rosa); }
+.aviso-atencion .aviso-etq { color: var(--rojo); }
+
+/* ─── Herramientas y materiales ───────────────────────────── */
+.herr {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5mm;
+    align-items: start;
+}
+.herr-caja {
+    background: var(--crema);
+    border-radius: 4mm;
+    padding: 4mm 7mm 2.5mm;
+    break-inside: avoid;
+    text-align: left;
+}
+.herr-caja.ancha { grid-column: span 2; }
+.herr-caja.ancha ul { columns: 2; column-gap: 8mm; }
+.herr-caja.ancha ul > li { break-inside: avoid; }
+.herr-caja h3 {
+    font-size: 10.5pt;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: var(--marron);
+    margin: 0 0 3mm;
+}
+.herr-caja ul { margin-bottom: 1mm; }
+.herr-caja li { margin-bottom: 1.8mm; }
+.herr-caja + .aviso, .herr + .aviso { margin-top: 6mm; }
+
+/* ─── Estructura general (página izquierda de la apertura) ── */
+.estructura h2.titulo { font-weight: 400; margin-bottom: 9mm; }
+.estr-caja {
+    background: var(--crema-claro);
+    border-radius: 4mm;
+    padding: 3.5mm 7mm 3.5mm 15mm;
+    margin-bottom: 4mm;
+    position: relative;
+    text-align: left;
+    break-inside: avoid;
+}
+.estr-caja .num {
+    position: absolute;
+    left: 6.5mm;
+    top: 2.5mm;
+    font-size: 14pt;
+    font-weight: 500;
+    font-style: italic;
+    color: var(--rojo);
+}
+.estr-caja .nom {
+    font-size: 9.5pt;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: var(--marron);
+    margin-bottom: 0.8mm;
+}
+.estr-caja p { margin: 0; font-size: 9.5pt; }
+.estr-caja ul { margin: 2mm 0 0.5mm; font-size: 9pt; }
+.estr-caja ul > li { margin-bottom: 1.2mm; }
+.estr-nota { margin-top: 6mm; font-size: 9.5pt; }
+
+/* ─── Apertura de capítulo ────────────────────────────────── */
+.apertura {
+    page: apertura;
+    height: 297mm;
+    position: relative;
+    overflow: hidden;
+    background:
+        linear-gradient(to bottom, rgba(255,255,255,0) 0, rgba(255,255,255,0.15) 35%, rgba(255,255,255,0.72) 52%, rgba(255,255,255,0.72) 100%),
+        url(fondo_apertura.jpg) no-repeat 22% 0 / auto 100%,
+        #fff;
+    text-align: left;
+}
+.ap-dentro { position: absolute; left: 19.5mm; right: 21mm; top: 12mm; bottom: 14mm; }
+.ap-etq { font-size: 10pt; font-weight: 400; letter-spacing: 0.02em; }
+.ap-num {
+    font-size: 96pt;
+    font-weight: 600;
+    font-style: italic;
+    color: var(--rojo);
+    line-height: 0.95;
+    margin: 1mm 0 0 -1.5mm;
+}
+.ap-tit {
+    font-size: 46pt;
+    font-weight: 600;
+    font-style: italic;
+    color: var(--rojo);
+    line-height: 1.05;
+    margin: 0;
+}
+.ap-intro {
+    position: absolute;
+    left: 0; right: 0;
+    bottom: 64mm;
+    text-align: justify;
+    font-size: 9.5pt;
+}
+.ap-intro p { margin-bottom: 2.6mm; }
+.ap-intro .aviso { margin: 4mm 0 0; background: rgba(246, 239, 228, 0.95); }
+.ap-toc {
+    position: absolute;
+    left: 0; right: 0; bottom: 0;
+    height: 56mm;
+}
+.ap-toc .etq {
+    font-size: 8.5pt;
+    color: var(--rojo);
+    letter-spacing: 0.04em;
+    margin-bottom: 2.5mm;
+}
+.ap-toc ul { display: grid; grid-auto-flow: column; grid-template-columns: 1fr 1fr; column-gap: 10mm; padding: 0; margin: 0; }
+.ap-toc li { margin: 0 0 2.2mm; padding-left: 10mm; font-size: 9pt; break-inside: avoid; }
+.ap-toc li::before { display: none; }
+.ap-toc .tn {
+    position: absolute; left: 0; top: -1.5pt;
+    font-size: 12pt; font-weight: 500; font-style: italic; color: var(--rojo);
+}
+.pestanas { position: absolute; right: 0; top: 62mm; }
+.pestana {
+    width: 11mm;
+    height: 16mm;
+    margin-bottom: 4.5mm;
+    border-radius: 4mm 0 0 4mm;
+    background: var(--rosa);
+    color: var(--rojo);
+    font-size: 10pt;
+    font-weight: 600;
+    font-style: italic;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.pestana.activa { background: var(--rojo); color: #fff; }
+
+/* ─── Cierre de capítulo: consejos, comprobaciones, siguiente paso ── */
+.consejos { counter-reset: consejo; }
+.consejo { position: relative; padding-left: 9mm; margin-bottom: 3.5mm; break-inside: avoid; }
+.consejo h3 {
+    counter-increment: consejo;
+    font-size: 10pt;
+    font-weight: 700;
+    color: var(--tinta);
+    margin: 0 0 1mm;
+}
+.consejo h3::before {
+    content: counter(consejo);
+    position: absolute;
+    left: 0;
+    width: 6mm;
+    text-align: right;
+    margin-top: -2.5pt;
+    font-size: 14pt;
+    font-weight: 500;
+    font-style: italic;
+    color: var(--rojo);
+}
+.consejo p { margin-bottom: 1.5mm; }
+h2.titulo.segundo { margin-top: 12mm; }
+.comprobaciones ul > li { margin-bottom: 1.8mm; }
+.siguiente {
+    margin-top: 8mm;
+    background: var(--crema);
+    border-radius: 4mm;
+    padding: 4mm 7mm;
+    break-inside: avoid;
+    text-align: left;
+}
+.siguiente .aviso-etq { margin-bottom: 1mm; }
+.siguiente p { margin: 0; }
+
+/* ─── Páginas preliminares ───────────────────────────────── */
+.limpia { page: limpia; }
+.portada-hueco { height: 240mm; }
+.pre-tit {
+    font-size: 26pt;
+    font-weight: 600;
+    color: var(--rojo);
+    margin: 0 0 8mm;
+    text-align: left;
+}
+.creditos { font-size: 8.5pt; line-height: 1.35; text-align: left; columns: 2; column-gap: 10mm; }
+.creditos p { margin: 0 0 2.6mm; break-inside: avoid; }
+.creditos .bloque { break-inside: avoid; margin-bottom: 3.5mm; }
+.creditos .bloque strong { display: block; color: var(--marron); font-weight: 600; text-transform: uppercase; font-size: 7.5pt; letter-spacing: 0.04em; margin-bottom: 0.6mm; }
+.legal { margin-top: 6mm; font-size: 7.5pt; line-height: 1.35; text-align: left; color: #333; }
+.legal p { margin: 0 0 2mm; }
+.agradec { margin-top: 8mm; }
+.agradec h3 { color: var(--rojo); font-size: 13pt; margin: 0 0 2mm; }
+.logos { display: flex; gap: 9mm; align-items: center; margin-top: 8mm; }
+.logos img { height: 13mm; width: auto; }
+
+.presentacion { font-size: 10.5pt; line-height: 1.45; }
+.presentacion ol > li { margin-bottom: 2.4mm; }
+
+.indice-cap { margin-bottom: 7mm; break-inside: avoid; }
+.indice-cap .cab {
+    display: flex; align-items: baseline; gap: 4mm;
+    border-bottom: 0.6pt solid var(--rojo);
+    padding-bottom: 1.5mm; margin-bottom: 2.5mm;
+}
+.indice-cap .cn { font-size: 26pt; font-weight: 600; font-style: italic; color: var(--rojo); line-height: 1; width: 13mm; }
+.indice-cap .ct { font-size: 14pt; font-weight: 600; flex: 1; text-align: left; }
+.indice-cap .cp { font-size: 10pt; font-weight: 600; }
+.indice-cap .linea { display: flex; align-items: baseline; padding-left: 17mm; margin-bottom: 1.6mm; font-size: 10pt; text-align: left; }
+.indice-cap .linea .sn { color: var(--rojo); font-style: italic; font-weight: 500; width: 10mm; }
+.indice-cap .linea .st { flex: 0 1 auto; }
+.indice-cap .linea .pt { flex: 1; border-bottom: 0.6pt dotted #999; margin: 0 2mm; transform: translateY(-2pt); }
+.indice-cap .linea .sp { font-weight: 500; }
+
+/* Apartados seguidos dentro del capítulo */
+.seguido + .seguido { margin-top: 13mm; }
+.seguido h2.titulo { break-after: avoid; }
+.seguido h2.titulo + * { break-before: avoid; }
+
+.siguiente { break-before: avoid; }
+.comprobaciones ul > li:last-child { break-after: avoid; }
+
+/* Índice en una sola página */
+.indice .pre-tit { margin-bottom: 6mm; }
+.indice .indice-cap { margin-bottom: 4.5mm; }
+.indice .indice-cap .cab { padding-bottom: 1mm; margin-bottom: 1.8mm; }
+.indice .indice-cap .cn { font-size: 20pt; }
+.indice .indice-cap .ct { font-size: 12.5pt; }
+.indice .indice-cap .linea { margin-bottom: 1.1mm; font-size: 9.5pt; }
+.junto { break-inside: avoid; }
+.junto > ul { margin-bottom: 0; }
+/* Los avisos largos pueden partirse entre páginas (repitiendo fondo y bordes) para no dejar huecos */
+.seguido .aviso { break-inside: auto; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.seguido .aviso p { orphans: 2; widows: 2; }
+
+/* ═══ Tipografía del Cuaderno ══════════════════════════════════
+   Montserrat: títulos en Black y mayúsculas, subtítulos en ExtraBold,
+   números rojos en ExtraBold rectos (sin cursiva). */
+h2.titulo { font-weight: 900; text-transform: uppercase; font-size: 21pt; letter-spacing: 0.005em; }
+.estructura h2.titulo { font-weight: 900; }
+h3 { font-weight: 800; text-transform: uppercase; font-size: 10.5pt; letter-spacing: 0.03em; }
+h4 { font-weight: 800; }
+.consejo h3, .agradec h3 { text-transform: none; letter-spacing: 0; }
+.consejo h3 { font-weight: 800; }
+ol > li::before, .estr-caja .num, .consejo h3::before, .ap-toc .tn,
+.pestana, .indice-cap .cn, .indice-cap .linea .sn { font-style: normal; font-weight: 800; }
+.estr-caja .nom, .aviso-etq, .ap-toc .etq { font-weight: 800; }
+.ap-etq { font-weight: 800; letter-spacing: 0.08em; }
+.ap-num { font-style: normal; font-weight: 900; }
+.ap-tit { font-style: normal; font-weight: 900; text-transform: uppercase; color: var(--tinta); font-size: 38pt; line-height: 1.02; }
+.pre-tit { font-weight: 900; text-transform: uppercase; color: var(--tinta); }
+.indice-cap .ct { font-weight: 800; text-transform: uppercase; font-size: 12pt; }
+.indice .indice-cap .ct { font-size: 11.5pt; }
+.cabeza { break-inside: avoid; }
+.cabeza h2.titulo + h3, .cabeza .lema + h3 { margin-top: 0; }
+.aviso p > .aviso-etq { display: inline-block; margin-bottom: 1mm; }
+.aviso p { orphans: 2; widows: 2; }
+
+/* Apertura en página izquierda: pestañas al borde izquierdo */
+.apertura.izq .pestanas { right: auto; left: 0; }
+.apertura.izq .pestana { border-radius: 0 4mm 4mm 0; }
+.apertura.izq .ap-dentro { left: 21mm; right: 19.5mm; }
+
+/* Herramientas y materiales: cajas compactas que se reparten en dos columnas sin huecos */
+.herr { display: block; columns: 2; column-gap: 5mm; }
+.herr-caja { display: inline-block; width: 100%; break-inside: avoid; margin: 0 0 5mm; padding: 4mm 5mm 2mm; font-size: 8.5pt; line-height: 1.35; }
+.herr-caja.ancha { grid-column: auto; }
+.herr-caja.ancha ul { columns: 1; }
+.herr-caja h3 { font-size: 8.5pt; margin: 0 0 2mm; }
+.herr-caja li { margin-bottom: 1.1mm; }
+.herr-caja li em { font-size: 7.8pt; }
+.herr { columns: auto; display: flex; gap: 5mm; align-items: flex-start; }
+.herr-col { flex: 1 1 0; min-width: 0; }
+.herr-caja { display: block; }
+
+/* ═══ Herramientas y materiales: página propia, cajas sin solapes ═══ */
+.herramientas { break-after: page; }
+.herramientas + .seguido { margin-top: 0; }
+.herr { display: grid; grid-template-columns: 1fr 1fr; column-gap: 5mm; columns: auto; align-items: start; }
+.herr-col { display: flex; flex-direction: column; gap: 4.5mm; min-width: 0; }
+.herr-caja { display: block; box-sizing: border-box; width: auto; margin: 0; }
+
+/* Vínculos (índice y «En este capítulo») sin aspecto de enlace */
+a { color: inherit; text-decoration: none; }
+.indice-cap a.cab, .indice-cap a.linea { color: inherit; }
+.ap-toc li a { display: block; }
+
+/* ═══ Portada (Montserrat, como el Cuaderno) ═══ */
+.portada {
+    page: apertura;
+    height: 297mm;
+    position: relative;
+    overflow: hidden;
+    background:
+        linear-gradient(to bottom, rgba(255,255,255,0.55) 0, rgba(255,255,255,0.2) 30%, rgba(255,255,255,0) 50%, rgba(255,255,255,0.25) 75%, rgba(255,255,255,0.9) 100%),
+        url(portada_fondo.jpg) no-repeat center / cover,
+        #fff;
+    text-align: left;
+}
+.por-etq {
+    position: absolute; left: 20mm; top: 18mm;
+    font-size: 7.5pt; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase;
+}
+.por-tit {
+    position: absolute; left: 20mm; right: 20mm; top: 34mm; margin: 0;
+    font-size: 31pt; font-weight: 900; line-height: 1.04; text-transform: uppercase; color: #000;
+}
+.por-tit span { color: var(--rojo); }
+.por-pie { position: absolute; left: 20mm; right: 20mm; bottom: 16mm; }
+.por-pie p { font-size: 10.5pt; max-width: 125mm; margin: 0 0 9mm; text-align: left; }
+.por-logos { display: flex; align-items: center; gap: 9mm; }
+.por-logos img { height: 11mm; width: auto; }
+.por-tit { font-size: 25pt; top: 32mm; right: 60mm; line-height: 1.08; }
+.portada { background:
+        linear-gradient(to bottom, rgba(255,255,255,0.85) 0, rgba(255,255,255,0.7) 22%, rgba(255,255,255,0) 42%, rgba(255,255,255,0.2) 75%, rgba(255,255,255,0.92) 100%),
+        url(portada_fondo.jpg) no-repeat center / cover, #fff; }
+.pre-tit { position: relative; }
+.por-tit { right: 15mm; font-size: 23pt; white-space: nowrap; }
