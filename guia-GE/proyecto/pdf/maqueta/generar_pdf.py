@@ -20,8 +20,7 @@ import markdown
 
 AQUI = Path(__file__).resolve().parent
 DOCS = AQUI.parent.parent / "docs"
-PORTADA = AQUI.parent / "Portada · Guía MADERAMEN JULIO.pdf"
-SALIDA = AQUI.parent / "Guia_autoconstruccion_Guinea_Ecuatorial.pdf"
+SALIDA = AQUI.parents[2] / "documentos" / "Guia_autoconstruccion_Guinea_Ecuatorial.pdf"   # la descarga de la web
 HTML = AQUI / "guia.html"
 CHROME_CANDIDATOS = [
     r"C:\Program Files\Google\Chrome\Application\chrome.exe",
@@ -399,12 +398,6 @@ def main():
             out.save(destino, garbage=3, deflate=True)
             print(f"AVISO: {SALIDA.name} está abierto; guardado como {destino.name}")
         n = out.page_count
-    # Copia para la descarga de la web (guia-GE/documentos/)
-    web = AQUI.parents[2] / "documentos" / SALIDA.name
-    if web.parent.is_dir():
-        import shutil
-        shutil.copyfile(destino, web)
-        print(f"Copiado a {web.relative_to(AQUI.parents[3])}")
     tmp.unlink(missing_ok=True)
     print(f"{SALIDA.name}: {n} páginas")
     for k in sorted(paginas, key=lambda k: paginas[k]):

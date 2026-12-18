@@ -24,24 +24,34 @@ Esto tiene una consecuencia directa en todo el contenido: **la claridad siempre 
 ## Estructura del repositorio
 
 ```
-/contexto
-    README.md               → este documento
-    memoria_ADSIDEO.md      → contexto y objetivos del proyecto de investigación
-    documento_diagnostico.md → diagnóstico de técnicas constructivas en Guinea Ecuatorial
-    tono_estilo.md          → cómo se escribe: registro, estructura, convenciones
-    outline.md              → índice completo de la guía y listado de imágenes necesarias
-    criterio_grafico.md     → cómo se ilustra: paleta, estilo, prompt base
+guia-GE/                         → la web publicada (maderamen.calab.es/guia-GE/)
+    index.html, <capítulo>/      → páginas generadas: NO editar, ver plantilla.html
+    plantilla.html, guia.js, style.css, documentos.js
+    generar-paginas.mjs          → node guia-GE/generar-paginas.mjs (regenera páginas y créditos)
+    documentos/                  → PDF descargables: diagnóstico, Cuaderno y guía completa
+    Imagenes/                    → logos de la web
 
-/docs
-    paso00_criterios_de_diseño.md  → Criterios de diseño
-    paso01_pasos_previos.md        → Pasos previos: limpieza, nivelación y replanteo
-    paso02_cimentacion.md          → fundación: zapata corrida y zócalo
-    paso03_cerramiento.md          → Cerramiento: paramentos verticales de madera
-    paso04_cubierta.md             → Cubierta: estructura de cerchas y chapa
-    paso05_carpinterias.md         → Carpintería y particiones interiores
-    paso06_instalaciones.md        → Instalaciones
-    paso99_mantemiento.md          → Mantenimiento
+guia-GE/proyecto/
+    README.md                    → este documento
+    docs/
+        paso00_presentacion.md   → presentación y créditos (web y PDF)
+        paso01_pasos_previos.md  → 1 · Pasos previos
+        paso02_fundamentos.md    → 2 · Fundamentos
+        paso03_cerramiento.md    → 3 · Cerramiento
+        paso04_cubierta.md       → 4 · Cubierta
+        paso05_interiores.md     → 5 · Interiores y acabados
+        paso06_mantenimiento.md  → 6 · Mantenimiento
+        outline.md               → índice de la guía
+        contexto/                → memoria, diagnóstico, tono, criterios y análisis de entrevistas
+        entrevistas/             → transcripciones de las entrevistas
+        imagenes/                → ilustraciones de trabajo
+        guia guinea.pdf          → maqueta de referencia de Affinity
+    pdf/maqueta/generar_pdf.py   → genera la guía en PDF desde los .md
+                                   (python guia-GE/proyecto/pdf/maqueta/generar_pdf.py → guia-GE/documentos/)
+    Whatsapp/                    → materiales del canal de WhatsApp
 ```
+
+Los mismos .md alimentan la web y el PDF: cualquier cambio de texto se hace en `docs/`.
 
 ---
 
